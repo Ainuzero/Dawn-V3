@@ -19,7 +19,7 @@ permissions:
 jobs:
   verify:
     name: Verify license inventory
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - name: Audit dependencies and license registries
@@ -29,7 +29,7 @@ jobs:
     name: Release build (keystore gated)
     needs: verify
     environment: release
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
 
@@ -53,7 +53,7 @@ jobs:
           distribution: temurin
           java-version: "17"
 
-      - uses: android-actions/setup-android@v3
+      - uses: android-actions/setup-android@v4
         if: steps.guard.outputs.enabled == 'true'
 
       - uses: gradle/actions/setup-gradle@v4
