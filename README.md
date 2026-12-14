@@ -5,10 +5,10 @@ proyek multi-track, mengedit note di piano roll, memutar instrumen, dan (tahap l
 vokal sintetis. Desain mengikuti blueprint riset (lampiran `DAWN_V1_DEVELOPMENT_BLUEPRINT.pdf`
 dan `DAWN_V1_MASTER_PROMPT.txt`). Nama teknis boleh bahasa Inggris; dokumentasi utama dicampur Indonesia/Inggris.
 
-> **Status jujur (2026-12-14):** Phase 0 (governance) dan Phase 1 (riset/spike desain) diselesaikan;
-> shell Compose berisi model data, validasi, kompiler MIDI deterministik, dan unit test. **Belum ada
-> APK jadi dari sesi ini** (host tanpa Android SDK; build ditetapkan di GitHub Actions). Jangan
-> mengklaim fitur audio/vokal sebelum ada bukti build dan uji perangkat.
+> **Status jujur (2026-12-14):** Phase 0/1 lokal selesai; `android-ci` GitHub Actions **hijau**
+> dan artifact debug APK terbukti (`app-debug.apk`, SHA-256 `c03e0b10…fbac6`). APK belum
+> diuji sentuh di Infinix GT 30 Pro, dan belum ada pemutaran audio/render vokal yang terbukti.
+> Jangan mengklaim fitur audio/synth/vokal sebelum ada bukti uji perangkat.
 
 ## Prinsip produk
 

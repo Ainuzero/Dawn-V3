@@ -38,13 +38,22 @@ Tanggal: 2026-12-14 (WIB). Mode: local source; APK belum ada sampai CI pertama h
   kelima registry lisensi; fail-closed bila ada yang hilang/tidak tercatat.
 - Host tidak memiliki Android SDK/Gradle; unit test dan APK dibangun di GitHub Actions JDK 17.
 
+## Bukti build (CI)
+
+- Repo publik: https://github.com/Ainuzero/Dawn-V3
+- `android-ci` run `49207630419` — **success**: JDK 17, SDK, Gradle 8.9, `testDebugUnitTest` + `assembleDebug`.
+- `android-debug-apk` run `49207836641` — **success**: artifact `dawn-v3-debug-apk-build1`.
+- APK: `app-debug.apk` ≈ 16.7 MB; SHA-256:
+  `c03e0b101d1cad68dfbd0e3529ce37feb8f30ead1e834bec9ffc14abe07fbac6`.
+- Catatan: build debug melalui CI, bukan klaim fitur audio. Belum ada pengujian peluncuran di
+  Infinix GT 30 Pro; playback, mixer audio, dan render vokal belum terbukti.
+
 ## Blocker / langkah berikut
 
-1. Buat repo publik kosong `Dawn-V3` di web (tanpa README/license), lalu jalankan
-   `bash scripts/push-remote.sh Ainuzero Dawn-V3 main` (lihat `docs/release/GITHUB_SETUP.md`).
-2. Pastikan `android-ci` hijau; catat durasi, hasil test, dan ukuran APK.
-3. Jalankan `android-debug-apk`, unduh APK + SHA-256, uji launch di Infinix GT 30 Pro.
-4. Baru lanjut spike UAPMD/OpenUtau Mobile dan fitur audio/vokal berdasarkan bukti build.
+1. Unduh artifact debug APK dari Actions, pasang ke HP, smoke test Home/Piano Roll/Credits,
+   dan laporkan crash melalui template issue.
+2. Perbaiki temuan uji perangkat; lanjutkan piano roll interaksi, undo/redo, dan ekspor SMF.
+3. Baru lanjut spike UAPMD/OpenUtau Mobile dan fitur audio/vokal berdasarkan bukti build.
 
 ## Larangan klaim
 
