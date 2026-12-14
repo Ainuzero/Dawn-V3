@@ -5,10 +5,17 @@ proyek multi-track, mengedit note di piano roll, memutar instrumen, dan (tahap l
 vokal sintetis. Desain mengikuti blueprint riset (lampiran `DAWN_V1_DEVELOPMENT_BLUEPRINT.pdf`
 dan `DAWN_V1_MASTER_PROMPT.txt`). Nama teknis boleh bahasa Inggris; dokumentasi utama dicampur Indonesia/Inggris.
 
-> **Status jujur (2026-12-14):** Phase 0/1 lokal selesai; `android-ci` GitHub Actions **hijau**
-> dan artifact debug APK terbukti (`app-debug.apk`, SHA-256 `c03e0b10…fbac6`). APK belum
-> diuji sentuh di Infinix GT 30 Pro, dan belum ada pemutaran audio/render vokal yang terbukti.
-> Jangan mengklaim fitur audio/synth/vokal sebelum ada bukti uji perangkat.
+> **Status jujur (recheck 2026-12-14, branch `phase/0-1-completion`):** Gate 0 otomatis
+> selesai (milestone/labels/issue, proteksi `main`, registry audit PASS). Shell DAWN V3
+> terbukti build: `android-ci` hijau (runs `49207630419`, `49208104643`); artifact debug
+> APK `16714344652` (`android-debug-apk` run `49207836641`, 16.212.505 byte,
+> SHA-256 `c03e0b10…fbac6`). Riset Phase 1 ter-SHA pass 2 untuk UAPMD, OpenUtau Mobile,
+> dan 11 kandidat lain; spike UAPMD/OpenUtau Mobile terisolasi (`_spikes/`, workflow dispatch-only).
+> APK belum diuji sentuh di Infinix GT 30 Pro, dan belum ada pemutaran audio/render vokal yang
+> terbukti. Jangan mengklaim fitur audio/synth/vokal sebelum ada bukti uji perangkat.
+> PR #9 https://github.com/Ainuzero/Dawn-V3/pull/9 (head final `b938056`): `android-ci`
+> `49215109141` success, `dependency-audit` `49215121675` success.
+> Detail: `docs/gates/phase-0-checklist.md`, `docs/gates/phase-1-checklist.md`.
 
 ## Prinsip produk
 
@@ -22,9 +29,9 @@ dan `DAWN_V1_MASTER_PROMPT.txt`). Nama teknis boleh bahasa Inggris; dokumentasi 
 
 | Fase | Gate utama | Status saat ini |
 |---|---|---|
-| 0 Governance & repo | README, LICENSE, notices, ADR, threat model, templates | Selesai lokal |
-| 1 Build feasibility spike | Bukti build fondasi; ADR berbasis bukti | Riset selesai; build CI/spike menunggu eksekusi |
-| 2 CI/CD & agent | Build/test artifact tanpa secret berlebih | Workflow disiapkan; secret belum diisi |
+| 0 Governance & repo | README, LICENSE, notices, ADR, threat model, templates, milestone/labels/issue, proteksi branch | ✅ Selesai (`docs/gates/phase-0-checklist.md`) |
+| 1 Build feasibility spike | Bukti build fondasi; ADR berbasis bukti; matriks lisensi/kompatibilitas; spike terisolasi | 🟡 Build shell hijau; riset pass 2 selesai; reproduksi spike upstream + uji device blocked |
+| 2 CI/CD & agent | Build/test artifact tanpa secret berlebih | 🟡 Workflow aktif; audit dispatch; `GEMINI_API_KEY` belum diisi pemilik |
 | 3 DAW MVP | Project simpan/buka, piano roll, MIDI, playback, WAV export | Shell + model + test disiapkan; fitur audio menyusul |
 | 4 Audio & instrumen | Engine stabil, SoundFont legal, gain/pan/mute/solo | Belum mulai (ADR-0002) |
 | 5 AI Music Director | Plan JSON tervalidasi → multitrack MIDI editable | Generator lokal + skema disiapkan |
@@ -86,17 +93,19 @@ DAWN-V3/
 
 - Kode baru: MIT (`LICENSE`).
 - Dependensi AndroidX/Compose: Apache-2.0 (lihat `THIRD_PARTY_NOTICES.md`).
-- Riset upstream (belum tentu dipakai): UAPMD MIT; OpenUtau Mobile Apache-2.0; OpenUtau MIT;
-  DiffSinger Apache-2.0 (kode); Oboe Apache-2.0; FluidSynth LGPL-2.1; miniaudio MIT/Unlicense.
+- Riset upstream (belum tentu dipakai): UAPMD MIT inti (modul opt-in Apache-2.0); OpenUtau Mobile
+  Apache-2.0; OpenUtau MIT; DiffSinger Apache-2.0 (kode); Oboe Apache-2.0; FluidSynth LGPL-2.1;
+  miniaudio Unlicense/MIT-0; audiocraft kode MIT (bobot CC-BY-NC-4.0, tidak dibundle).
 - Detail dan status aset/model/voicebank ada di file registry lisensi. Jangan menganggap kode
   berlisensi berarti model/sampel juga bebas.
 
 ## Roadmap backlog (kecil, actionable)
 
-1. Menghubungkan repo ke akun GitHub (token) dan memilih visibilitas; push `main`.
-2. Memastikan `android-ci.yml` hijau di CI pertama; simpan log dan ukuran APK.
-3. Piano roll interaksi sentuh (gambar grid, tambah/geser/ubah durasi note, velocity lane, snap, undo/redo).
-4. Pilih spike engine (UAPMD vs synthsizer ringan) berdasarkan metrik Phase 1.
-5. Adapter AI cloud dengan schema MusicPlan + fallback lokal; indikator status offline.
-6. Vocal track: lyrics→note editor; integrasi render async; registry voicebank berizin.
-7. Mixer/export WAV/stem dengan validasi durasi, kanal, sample rate.
+1. ~~Menghubungkan repo ke GitHub dan push `main`~~ ✅ https://github.com/Ainuzero/Dawn-V3 (public); proteksi branch `main` aktif.
+2. ~~Memastikan `android-ci` hijau di CI; simpan log dan ukuran APK~~ ✅ runs `49207630419`, `49208104643`; artifact `16714344652` (`android-debug-apk` run `49207836641`, 16.212.505 byte) + SHA-256.
+3. Unduh artifact debug APK, pasang di Infinix GT 30 Pro, smoke test Home/Piano Roll/Credits; laporkan crash via `bug_report.yml`.
+4. Dispatch `spike-uapmd.yml` / `spike-openutau-mobile.yml` pada window kuota; ukur durasi, ukuran APK, menit runner; perbarui ADR-0001 dengan metrik nyata.
+5. Piano roll interaksi sentuh (grid, tambah/geser/resize note, velocity lane, snap, undo/redo).
+6. Adapter AI cloud dengan schema MusicPlan + fallback lokal; indikator status offline.
+7. Vocal track: lyrics→note editor; integrasi render async; registry voicebank berizin.
+8. Mixer/export WAV/stem dengan validasi durasi, kanal, sample rate.

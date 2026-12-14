@@ -2,6 +2,8 @@
 
 > Sumber: file build yang diambil 2026-12-14 (`docs/research/raw/`). Versi dapat berubah;
 > verifikasi ulang sebelum spike. Kolom "DAWN shell" = aplikasi Kotlin/Compose yang dibuat di sesi ini.
+> Recheck pass 2 2026-12-14: data tag/SHA upstream di Section D diverifikasi ulang via GitHub API
+> (`docs/research/raw/stack-metadata.json`); tidak ada keputusan ADR yang diubah.
 
 ## A. Shell DAWN V3 (greenfield Kotlin/Compose)
 
@@ -42,11 +44,16 @@
 
 ## D. Native instrument (ruang lingkup Phase 4, belum dipakai)
 
-| Komponen | Persyaratan | Risiko |
+> Recheck pass 2 **2026-12-14** (GitHub API): tag/versi di bawah adalah data upstream terverifikasi;
+> metadata lengkap SHA/date/sources di `docs/research/raw/stack-metadata.json`. Keputusan arsitektur
+> (ADR-0002, ADR-0003) tidak berubah; pembaruan hanya pada fakta versi/build.
+
+| Komponen | Versi/tag terverifikasi & persyaratan | Risiko / catatan |
 |---|---|---|
-| FluidSynth | NDK 27.x (dok upstream), API 24+, vcpkg dependencies (oboe, libsndfile), CMake/Ninja | LGPL-2.1: dynamic linking; hindari flag dependency GPL; build arm64 dulu |
-| Oboe | Prefab Android library, Apache-2.0 | Hanya bila path audio native dipakai |
-| SoundFont | File `.sf2`/`.sf3` bukan kode; lisensi sampel terpisah | Jangan bundle tanpa manifest (ASSET_LICENSES.md) |
+| FluidSynth | Tag `v2.6.4` @ `38a823746e…`; head master `c18957085f…`; NDK `27.3.13750724`, min API 24; vcpkg `2026.10.16` deps `oboe` + `libsndfile` (FLAC/OGG/Vorbis/Opus); CMake/Ninja via `.github/scripts/android-build.sh`; output `libfluidsynth.so` + `libfluidsynth-assetloader.so`; arm64-v8a dulu; cek 16 KB ELF (Android 15+) | LGPL-2.1: dynamic linking/relinkable; hindari dependency GPL opsional; `libc++_shared.so` dari app; prebuilt Release tersedia untuk proof-build |
+| Oboe | Tag `1.11.2` @ `a36d098e37…`; head main `e1ec366ce03…`; prefab Android library, Apache-2.0; driver OpenSL ES (API 16+) / AAudio (API 27+) | Hanya bila path audio native dipakai; jangan campur dua callback engine (aturan E.2) |
+| miniaudio (cadangan) | Tag `0.11.26` @ `877ea4a7c2…`; single-header C; Android didukung; lisensi Unlicense ATAU MIT-0 (`LICENSE`; API NOASSERTION) | Cadangan ringan untuk playback/capture; bukan synth atau sequencer; tidak menggantikan FluidSynth/Oboe untuk fitur native |
+| SoundFont (aset `.sf2`/`.sf3`) | GeneralUser-GS: tanpa LICENSE/COPYING (null SPDX); MS Basic v2.0.0: API NOASSERTION, `LICENSE` prosa klaim MIT tanpa COPYING, `Sample_Sources.csv` 227 baris | Jangan bundle tanpa manifest lisensi (ASSET_LICENSES.md); MS Basic wajib audit per-sampel sebelum dipakai; lebih baik unduh in-app |
 
 ## E. Aturan kompabilitas yang dikunci
 

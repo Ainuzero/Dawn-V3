@@ -1,0 +1,107 @@
+name: spike-openutau-mobile-metadata
+
+# Bukti spike terisolasi untuk vocoder712/OpenUtauMobile.
+# Metadata-only: TIDAK menginstal .NET SDK, workload Android, maupun NDK; tidak ada build APK di sini.
+# Hanya dijalankan manual (workflow_dispatch); tidak aktif pada push, pull_request, maupun schedule.
+# Langkah build dotnet manual didokumentasikan di _spikes/openutau-mobile/spike-plan.md dan
+# ditempatkan sebagai komentar di bawah agar job ini tetap pasti hijau dan hemat menit.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  UPSTREAM_REPO: vocoder712/OpenUtauMobile
+
+jobs:
+  metadata-check:
+    name: Metadata check (no SDK)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print dispatch context
+        shell: bash
+        run: |
+          set -euo pipefail
+          echo "event=${{ github.event_name }}"
+          echo "run_id=${{ github.run_id }}"
+          echo "repo=${{ github.repository }}"
+
+      - name: Fetch upstream refs (master/dev) and compare summary
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ env.UPSTREAM_REPO }}
+        run: |
+          set -u
+          for ref in master dev; do
+            curl -fsSL -H "Authorization: Bearer $GH_TOKEN" \
+              -H "Accept: application/vnd.github+json" \
+              "https://api.github.com/repos/$REPO/branches/$ref" \
+              | python3 -c 'import sys,json; d=json.load(sys.stdin); c=d["commit"]; print(f"branch={d[\"name\"]} sha={c[\"sha\"]} date={c[\"commit\"][\"committer\"][\"date\"]} msg={c[\"commit\"][\"message\"].splitlines()[0]}")' \
+              || echo "WARN: metadata for $ref unavailable (rate limit or network); see docs/research/raw/om-metadata.json"
+          done
+          curl -fsSL -H "Authorization: Bearer $GH_TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/$REPO/compare/master...dev" \
+            | python3 -c 'import sys,json; d=json.load(sys.stdin); print(f"compare status={d[\"status\"]} dev_ahead_by={d[\"ahead_by\"]} master_behind_by={d[\"behind_by\"]} total_commits={d[\"total_commits\"]}")' \
+            || echo "WARN: compare unavailable; see docs/research/raw/om-metadata.json"
+
+      - name: Fetch latest tags, latest release assets, and recent upstream runs (third-party evidence)
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ env.UPSTREAM_REPO }}
+        run: |
+          set -u
+          echo "== latest tags =="
+          curl -fsSL -H "Authorization: Bearer $GH_TOKEN" \
+            "https://api.github.com/repos/$REPO/tags?per_page=8" \
+            | python3 -c 'import sys,json; [print(f"{t[\"name\"]} {t[\"commit\"][\"sha\"]}") for t in json.load(sys.stdin)]' \
+            || echo "WARN: tags unavailable"
+          echo "== latest release (tag, published_at, assets) =="
+          curl -fsSL -H "Authorization: Bearer $GH_TOKEN" \
+            "https://api.github.com/repos/$REPO/releases/latest" \
+            | python3 -c 'import sys,json; d=json.load(sys.stdin); print(d.get("tag_name"), d.get("published_at"), [(a["name"], a["size"]) for a in d.get("assets", [])])' \
+            || echo "WARN: latest release unavailable"
+          echo "== recent upstream runs (pihak ketiga; BUKAN eksekusi DAWN V3) =="
+          curl -fsSL -H "Authorization: Bearer $GH_TOKEN" \
+            "https://api.github.com/repos/$REPO/actions/runs?per_page=10" \
+            | python3 -c 'import sys,json; [print(r["id"], "|", r["name"], "|", r["event"], "|", r["conclusion"], "|", r["head_branch"], "|", r["head_sha"][:12], "|", r["created_at"], "|", r["html_url"]) for r in json.load(sys.stdin).get("workflow_runs", [])]' \
+            || echo "WARN: runs unavailable; see docs/research/raw/om-metadata.json runs_summary"
+
+      - name: Print .NET build prerequisites checklist (V2 dev)
+        shell: bash
+        run: |
+          set -euo pipefail
+          cat <<'EOF'
+          Prasyarat build OpenUtauMobile V2 (dev) — TIDAK dipenuhi host Phase 1 (tanpa .NET SDK/workload/Android SDK/NDK/adb):
+          1. .NET SDK 11.0.100 (global.json, rollForward latestPatch)
+          2. dotnet workload install android
+          3. Java Temurin 21
+          4. Android SDK platforms;android-37.0 + build-tools;37.0.0 + platform-tools
+          5. Android NDK 30.0.16248370 (native/worldline, native/game via Bazel)
+          6. Python 3.13 + Bazelisk 1.29.0 (composite action .github/actions/setup-worldline)
+          7. swap 6 GB pada runner Release; Release AOT 20-40 menit; spike utamakan Debug/build arm64
+          8. Tanpa keystore upstream: APK debug / -p:AndroidKeyStore=false
+          Rencana lengkap: _spikes/openutau-mobile/spike-plan.md (bagian 3 dan 4)
+          Bukti CI pihak ketiga: docs/research/02-openutau-mobile-inspection.md bagian 6.3
+          Keputusan integrasi: aplikasi terpisah + pertukaran .ustx, atau referensi format; solusi .NET TIDAK digabung ke shell Kotlin.
+          EOF
+
+      # ============================================================================
+      # MANUAL .NET BUILD STEP — sengaja dinonaktifkan pada job metadata-only ini.
+      # Runner ini tidak memiliki .NET SDK/Android SDK; mengaktifkan dotnet publish di sini
+      # hanya akan gagal dan membuang menit. Jalankan di fork/job CI khusus sesuai
+      # _spikes/openutau-mobile/spike-plan.md setelah checkout PIN dev SHA:
+      #
+      #   dotnet restore OpenUtauMobile.Android/OpenUtauMobile.Android.csproj
+      #   dotnet build  OpenUtauMobile.Android/OpenUtauMobile.Android.csproj --runtime android-arm64
+      #   dotnet publish OpenUtauMobile.Android/OpenUtauMobile.Android.csproj \
+      #       --runtime android-arm64 -c Debug \
+      #       -p:AndroidPackageFormat=apk -p:AndroidKeyStore=false
+      #
+      # Aturan: jangan pernah memasukkan solusi .NET ke shell Kotlin; batas interaksi adalah
+      # berkas USTX dan rujukan arsitektur/format.
+      # ============================================================================

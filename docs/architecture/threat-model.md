@@ -41,6 +41,32 @@ dependency atau workflow.
 8. **Aset proyek rusak saat cloud gagal**
    - Mitigasi: draft lokal aman; status offline ditampilkan jelas; cloud failure tidak menghapus proyek;
      simpan proyek sebagai JSON/MIDI di storage privat.
+9. **Provenance artifact build (APK, checksum, run CI)**
+   - Aset: APK debug artifact, SHA-256, nama workflow/run, commit SHA, runner.
+   - Mitigasi: setiap APK yang dirujuk terdokumentasi dengan workflow name, run ID, artifact ID,
+     commit SHA, ukuran byte, dan SHA-256 (lihat `docs/gates/phase-1-checklist.md`); artifact
+     diunduh hanya dari Actions repo resmi; tidak menjalankan artifact dari fork tak tepercaya;
+     debug APK tidak ditandatangani keystore produksi; keystore rilis tidak pernah masuk artifact.
+10. **Keystore signing rilis (belum dipakai, desain aman)**
+    - Aset: `ANDROID_KEYSTORE_BASE64`, `SIGNING_KEY_ALIAS`, password.
+    - Mitigasi: hanya GitHub Secrets environment job release; decode ke file sementara (`$RUNNER_TEMP`)
+      lalu dihapus; tidak di-upload artifact; tidak di-cache log; backup off-repo oleh pemilik;
+      `android-release.yml` hanya jalan pada tag terproteksi, bukan push biasa.
+11. **Agen AI (Gemini/action) bertindak atas issue/PR**
+    - Mitigasi: workflow agent `workflow_dispatch`/issue_comment dengan secret `GEMINI_API_KEY`
+      ter-gate; `permissions` terbatas; tidak ada `pull_request_target` untuk fork; agen tidak
+      push ke `main`; hasil wajib PR untuk review manusia; tidak menghapus lisensi/atribusi
+      atau menambah dependency tanpa URL+lisensi.
+
+## Tabel aset & lokasi aman (diperbarui)
+
+| Aset | Lokasi diizinkan | Lokasi dilarang |
+|---|---|---|
+| PAT / token akun | Env sesi / GitHub Secrets pengguna | Repo, commit, issue, log, APK, `dist/`, file teks |
+| `GEMINI_API_KEY` | GitHub Secrets job ter-gate | Source code, workflow YAML, chat, artifact |
+| Keystore rilis + password | GitHub Secrets (job release); backup offline pemilik | Repo, history git, artifact upload |
+| APK debug + checksum | Artifact Actions (run resmi); `dist/` lokal gitignored | Tidak di-commit ke git |
+| Model bobot / voicebank / SoundFont | Unduhan sadar + registry lisensi; cache lokal per-aset | Bundle diam-diam ke APK/repo |
 
 ## Prinsip
 

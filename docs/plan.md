@@ -22,9 +22,9 @@
 
 ## Urutan fase dan artefak
 
-1. **Phase 0 governance**: README, LICENSE, SECURITY, CONTRIBUTING, registry lisensi, ADR, threat model, template issue/PR. ✅
-2. **Phase 1 riset**: inspeksi 13 repo dengan SHA, matriks lisensi/kompatibilitas, feasibility report. ✅ (build spike menunggu CI)
-3. **Phase 2 CI**: `android-ci.yml`, `android-debug-apk.yml`, `dependency-audit.yml`, release + Gemini gated; verifikasi pertama kali CI dijalankan. 🟡
+1. **Phase 0 governance**: README, LICENSE, SECURITY, CONTRIBUTING, registry lisensi, ADR, threat model, template issue/PR, milestone/labels/issue, proteksi branch, audit PASS. ✅ `docs/gates/phase-0-checklist.md`
+2. **Phase 1 riset**: inspeksi UAPMD + OpenUtauMobile (master/dev) + 11 kandidat lain dengan SHA penuh/tanggal/lisensi; matriks kompatibilitas/lisensi; ADR-0001 evidence; spike terisolasi `_spikes/` + workflow dispatch-only. ✅ riset; 🟡 reproduksi build spike upstream & uji device blocked. `docs/gates/phase-1-checklist.md`
+3. **Phase 2 CI**: `android-ci.yml`, `android-debug-apk.yml`, `dependency-audit.yml`, release + Gemini gated; `android-ci` hijau di `main` (runs `49207630419`, `49208104643`) dan di PR #9 head final `b938056` (run `49215109141`); audit CI success (head final run `49215121675`). 🟡 secret `GEMINI_API_KEY`/keystore menunggu pemilik
 4. **Phase 3 DAW MVP**: repo file persistensi di Home; piano roll interaksi; MIDI import/export SMF; undo/redo; metronome; playback setelah engine dipilih. ⬜
 5. **Phase 4 audio/instrumen**: bukti engine (spike UAPMD atau synth ringan); SoundFont legal; gain/pan/mute/solo fungsional. ⬜
 6. **Phase 5 AI**: adapter cloud LLM (schema validation, retry/quota, preview, regenerate); fallback lokal sudah ada. ⬜

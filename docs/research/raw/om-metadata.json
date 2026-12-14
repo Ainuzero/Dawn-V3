@@ -1,0 +1,1375 @@
+{
+  "metadata_generated_at": "2026-12-14T04:34:41Z",
+  "refresh_date": "2026-12-14",
+  "scope": "Phase 1 gate refresh (pass 2) untuk DAWN V3; bukti upstream pihak ketiga + metadata; TIDAK ada build APK lokal pada pass ini; tidak ada kode .NET/MAUI/Avalonia yang dimasukkan ke shell Kotlin",
+  "repo": {
+    "full_name": "vocoder712/OpenUtauMobile",
+    "html_url": "https://github.com/vocoder712/OpenUtauMobile",
+    "description": "OpenUtau Mobile 是一个面向移动端的开源免费歌声合成软件； OpenUtau Mobile is a free and open-source singing voice synthesis software for mobile devices.",
+    "default_branch": "master",
+    "license_spdx": "Apache-2.0",
+    "archived": false,
+    "language": "C#",
+    "stars": 412,
+    "forks": 112,
+    "open_issues": 135,
+    "pushed_at": "2026-12-05T15:18:14Z",
+    "updated_at": "2026-12-13T15:46:03Z",
+    "created_at": "2025-10-14T14:37:26Z",
+    "size_kb": 139029
+  },
+  "branches": {
+    "master": {
+      "head_sha": "11a8cf62bbaec7c8317a228121318be2a0c3d73d",
+      "commit_date": "2026-12-04T14:49:41Z",
+      "commit_message": "Fix nightly build link in README_zh.md",
+      "role": "V1 legacy (README: legacy mode); .NET 9 MAUI; OpenUtauMobile/OpenUtauMobile.csproj; min Android API 21",
+      "url": "https://github.com/vocoder712/OpenUtauMobile/tree/master",
+      "recent_commits": [
+        {
+          "sha": "11a8cf62bbaec7c8317a228121318be2a0c3d73d",
+          "date": "2026-12-04T14:49:41Z",
+          "message": "Fix nightly build link in README_zh.md"
+        },
+        {
+          "sha": "ec7b11e8cf536241eb0508e10634ff1c8083fd78",
+          "date": "2026-12-04T14:48:59Z",
+          "message": "Fix nightly version download link in README"
+        },
+        {
+          "sha": "17a86f602e054c345841684224903004eff1f536",
+          "date": "2026-09-08T02:05:39Z",
+          "message": "fix: Update nightly version download link in README"
+        },
+        {
+          "sha": "5dee76de56da60f92b4c1dbbb6b3ea8ab583ec1a",
+          "date": "2026-08-28T15:32:33Z",
+          "message": "ci: 增加主调度入口"
+        },
+        {
+          "sha": "21a43b2df6c0303e3463253f4f05b2eeaafe91d5",
+          "date": "2026-08-22T08:05:40Z",
+          "message": "Add build workflow on `dev` branch for multiple platforms"
+        }
+      ]
+    },
+    "dev": {
+      "head_sha": "1d354f06115cbcee1bab36d6c446213481965ab4",
+      "commit_date": "2026-12-04T14:30:49Z",
+      "commit_message": "ci: 修改工作流产物命名 (#432)",
+      "role": "V2 active; Avalonia 12.2.0; core net10.0; Android head net11.0-android37.0; min Android API 24; multi-project; native C++ dibangun dari sumber via Bazel",
+      "url": "https://github.com/vocoder712/OpenUtauMobile/tree/dev",
+      "recent_commits": [
+        {
+          "sha": "1d354f06115cbcee1bab36d6c446213481965ab4",
+          "date": "2026-12-04T14:30:49Z",
+          "message": "ci: 修改工作流产物命名 (#432)"
+        },
+        {
+          "sha": "3248f8c4bfb02ee50184ac7c981b4b4be9742ad3",
+          "date": "2026-12-04T05:24:12Z",
+          "message": "Chore/upgrade dotnet11 (#430)"
+        },
+        {
+          "sha": "4488c34898ce610f26cb37108731282f3b3aaf5a",
+          "date": "2026-12-03T15:45:20Z",
+          "message": "Chore/plugin version check (#429)"
+        },
+        {
+          "sha": "adeb304696d889735e2883851c6c10f7a8cb4741",
+          "date": "2026-12-01T12:33:03Z",
+          "message": "Feature/more settings (#428)"
+        },
+        {
+          "sha": "8c108e66ab4d37f578c0001700c69447e3ed9162",
+          "date": "2026-11-30T12:58:38Z",
+          "message": "feature: 实现显示已渲染的歌声波形 (#426)"
+        }
+      ]
+    },
+    "compare": {
+      "comparison_url": "https://github.com/vocoder712/OpenUtauMobile/compare/master...dev",
+      "status": "diverged",
+      "ahead_by": 306,
+      "behind_by": 12,
+      "total_commits": 306,
+      "note": "dev 306 ahead, 12 behind master; diverged; master hanya menerima fix README/legacy"
+    }
+  },
+  "latest_tags": [
+    {
+      "name": "v2.0.10",
+      "sha": "4488c34898ce610f26cb37108731282f3b3aaf5a",
+      "commit_date": "2026-12-03T15:45:20Z",
+      "commit_message": "Chore/plugin version check (#429)"
+    },
+    {
+      "name": "v2.0.9",
+      "sha": "6f1096449040de1f93dfbfebe83cffa0107c4594",
+      "commit_date": "2026-10-24T15:54:30Z",
+      "commit_message": "feature: 开放各个平台的音符提取 (#398)"
+    },
+    {
+      "name": "v2.0.8",
+      "sha": "ff0fb34b28c6becda2fee5230722d4eb98e23112",
+      "commit_date": "2026-09-17T16:23:56Z",
+      "commit_message": "fix: 暂时移除Android armhf构建，修Windows arm64 (#353)"
+    },
+    {
+      "name": "v2.0.7",
+      "sha": "a2239de25b4cd5c4ebe886d2ebfdc3cbb610c5eb",
+      "commit_date": "2026-09-03T15:39:10Z",
+      "commit_message": "fix: 保留对旧的依赖包的支持 (#316)"
+    },
+    {
+      "name": "v2.0.6",
+      "sha": "35aa55f03ecbc0b9086f86417193c9978084864e",
+      "commit_date": "2026-08-29T13:04:17Z",
+      "commit_message": "feature: 实现打开外部uri (#307)"
+    },
+    {
+      "name": "v2.0.5",
+      "sha": "af31f17f91431e91cdef3893fd38983fea56524c",
+      "commit_date": "2026-08-28T15:29:10Z",
+      "commit_message": "Merge pull request #294 from vocoder712/ci/unify-build-release"
+    },
+    {
+      "name": "1.1.7",
+      "sha": "70382fb81b4357df6d37a30d8d12e9684843fda6",
+      "commit_date": "2025-12-31T16:04:05Z",
+      "commit_message": "lyrics"
+    },
+    {
+      "name": "1.1.3",
+      "sha": "461857aec8247e0582aef141826d3aedf68423a1",
+      "commit_date": "2025-11-09T16:22:00Z",
+      "commit_message": "Merge pull request #56 from vocoder712/fix/appicon"
+    },
+    {
+      "name": "1.0.7",
+      "sha": "e5597017d693475105d7253d1154f2388994df40",
+      "commit_date": null,
+      "commit_message": null
+    },
+    {
+      "name": "1.0.4",
+      "sha": "55373cad9abed9c5c96effcc5539235852ef4f20",
+      "commit_date": null,
+      "commit_message": null
+    },
+    {
+      "name": "1.0.3",
+      "sha": "a004a6090784024c61aea14b211ec8cf5e86cab8",
+      "commit_date": null,
+      "commit_message": null
+    },
+    {
+      "name": "1.0.2",
+      "sha": "87f437b95ce9d1aa5e7ba97f02ac5f276c7ee3f1",
+      "commit_date": null,
+      "commit_message": null
+    }
+  ],
+  "releases": [
+    {
+      "tag_name": "1.1.7",
+      "name": "v1.1.7",
+      "published_at": "2025-12-31T16:25:36Z",
+      "draft": false,
+      "prerelease": false,
+      "html_url": "https://github.com/vocoder712/OpenUtauMobile/releases/tag/1.1.7",
+      "has_apk_asset": true,
+      "assets": [
+        {
+          "name": "openutaumobile-v1.1.7-arm64-v8a.apk",
+          "size_bytes": 189868483,
+          "download_count": 62154,
+          "url": "https://github.com/vocoder712/OpenUtauMobile/releases/download/1.1.7/openutaumobile-v1.1.7-arm64-v8a.apk"
+        },
+        {
+          "name": "openutaumobile-v1.1.7-armeabi-v7a.apk",
+          "size_bytes": 188771201,
+          "download_count": 9507,
+          "url": "https://github.com/vocoder712/OpenUtauMobile/releases/download/1.1.7/openutaumobile-v1.1.7-armeabi-v7a.apk"
+        },
+        {
+          "name": "openutaumobile-v1.1.7-x86.apk",
+          "size_bytes": 191751305,
+          "download_count": 7645,
+          "url": "https://github.com/vocoder712/OpenUtauMobile/releases/download/1.1.7/openutaumobile-v1.1.7-x86.apk"
+        },
+        {
+          "name": "openutaumobile-v1.1.7-x86_64.apk",
+          "size_bytes": 191555366,
+          "download_count": 6732,
+          "url": "https://github.com/vocoder712/OpenUtauMobile/releases/download/1.1.7/openutaumobile-v1.1.7-x86_64.apk"
+        },
+        {
+          "name": "openutaumobile-v1.1.7.apk",
+          "size_bytes": 250085470,
+          "download_count": 69237,
+          "url": "https://github.com/vocoder712/OpenUtauMobile/releases/download/1.1.7/openutaumobile-v1.1.7.apk"
+        }
+      ]
+    },
+    {
+      "tag_name": "1.1.3",
+      "name": "v1.1.3",
+      "published_at": "2025-11-09T16:39:46Z",
+      "draft": false,
+      "prerelease": false,
+      "html_url": "https://github.com/vocoder712/OpenUtauMobile/releases/tag/1.1.3",
+      "has_apk_asset": true,
+      "assets": [
+        {
+          "name": "openutaumobile-v1.1.3-arm64-v8a.apk",
+          "size_bytes": 189614122,
+          "download_count": 4872,
+          "url": "https://github.com/vocoder712/OpenUtauMobile/releases/download/1.1.3/openutaumobile-v1.1.3-arm64-v8a.apk"
+        },
+        {
+          "name": "openutaumobile-v1.1.3-armeabi-v7a.apk",
+          "size_bytes": 188508648,
+          "download_count": 870,
+          "url": "https://github.com/vocoder712/OpenUtauMobile/releases/download/1.1.3/openutaumobile-v1.1.3-armeabi-v7a.apk"
+        },
+        {
+          "name": "openutaumobile-v1.1.3-x86.apk",
+          "size_bytes": 191496944,
+          "download_count": 651,
+          "url": "https://github.com/vocoder712/OpenUtauMobile/releases/download/1.1.3/openutaumobile-v1.1.3-x86.apk"
+        },
+        {
+          "name": "openutaumobile-v1.1.3-x86_64.apk",
+          "size_bytes": 191292813,
+          "download_count": 700,
+          "url": "https://github.com/vocoder712/OpenUtauMobile/releases/download/1.1.3/openutaumobile-v1.1.3-x86_64.apk"
+        },
+        {
+          "name": "openutaumobile-v1.1.3.apk",
+          "size_bytes": 249695941,
+          "download_count": 4361,
+          "url": "https://github.com/vocoder712/OpenUtauMobile/releases/download/1.1.3/openutaumobile-v1.1.3.apk"
+        }
+      ]
+    },
+    {
+      "tag_name": "1.0.7",
+      "name": "v1.0.7",
+      "published_at": "2025-10-23T09:23:12Z",
+      "draft": false,
+      "prerelease": false,
+      "html_url": "https://github.com/vocoder712/OpenUtauMobile/releases/tag/1.0.7",
+      "has_apk_asset": true,
+      "assets": [
+        {
+          "name": "openutaumobile-1.0.7-arm64-v8a.apk",
+          "size_bytes": 174743610,
+          "download_count": 3003,
+          "url": "https://github.com/vocoder712/OpenUtauMobile/releases/download/1.0.7/openutaumobile-1.0.7-arm64-v8a.apk"
+        },
+        {
+          "name": "openutaumobile-1.0.7-armeabi-v7a.apk",
+          "size_bytes": 173629944,
+          "download_count": 419,
+          "url": "https://github.com/vocoder712/OpenUtauMobile/releases/download/1.0.7/openutaumobile-1.0.7-armeabi-v7a.apk"
+        },
+        {
+          "name": "openutaumobile-1.0.7-x86.apk",
+          "size_bytes": 176622336,
+          "download_count": 278,
+          "url": "https://github.com/vocoder712/OpenUtauMobile/releases/download/1.0.7/openutaumobile-1.0.7-x86.apk"
+        },
+        {
+          "name": "openutaumobile-1.0.7-x86_64.apk",
+          "size_bytes": 176414109,
+          "download_count": 219,
+          "url": "https://github.com/vocoder712/OpenUtauMobile/releases/download/1.0.7/openutaumobile-1.0.7-x86_64.apk"
+        },
+        {
+          "name": "openutaumobile-1.0.7.apk",
+          "size_bytes": 234731221,
+          "download_count": 1809,
+          "url": "https://github.com/vocoder712/OpenUtauMobile/releases/download/1.0.7/openutaumobile-1.0.7.apk"
+        }
+      ]
+    },
+    {
+      "tag_name": "1.0.4",
+      "name": "v1.0.4",
+      "published_at": "2025-10-17T11:15:22Z",
+      "draft": false,
+      "prerelease": false,
+      "html_url": "https://github.com/vocoder712/OpenUtauMobile/releases/tag/1.0.4",
+      "has_apk_asset": true,
+      "assets": [
+        {
+          "name": "pers.vocoder712.openutaumobile-arm64-v8a.apk",
+          "size_bytes": 101261054,
+          "download_count": 999,
+          "url": "https://github.com/vocoder712/OpenUtauMobile/releases/download/1.0.4/pers.vocoder712.openutaumobile-arm64-v8a.apk"
+        },
+        {
+          "name": "pers.vocoder712.openutaumobile-universal.apk",
+          "size_bytes": 122101917,
+          "download_count": 571,
+          "url": "https://github.com/vocoder712/OpenUtauMobile/releases/download/1.0.4/pers.vocoder712.openutaumobile-universal.apk"
+        },
+        {
+          "name": "pers.vocoder712.openutaumobile-x86_64.apk",
+          "size_bytes": 102931553,
+          "download_count": 344,
+          "url": "https://github.com/vocoder712/OpenUtauMobile/releases/download/1.0.4/pers.vocoder712.openutaumobile-x86_64.apk"
+        }
+      ]
+    },
+    {
+      "tag_name": "1.0.3",
+      "name": "v1.0.3",
+      "published_at": "2025-10-15T03:54:50Z",
+      "draft": false,
+      "prerelease": false,
+      "html_url": "https://github.com/vocoder712/OpenUtauMobile/releases/tag/1.0.3",
+      "has_apk_asset": true,
+      "assets": [
+        {
+          "name": "pers.vocoder712.openutaumobile-arm64-v8a.apk",
+          "size_bytes": 101055377,
+          "download_count": 689,
+          "url": "https://github.com/vocoder712/OpenUtauMobile/releases/download/1.0.3/pers.vocoder712.openutaumobile-arm64-v8a.apk"
+        },
+        {
+          "name": "pers.vocoder712.openutaumobile-universal.apk",
+          "size_bytes": 121875760,
+          "download_count": 435,
+          "url": "https://github.com/vocoder712/OpenUtauMobile/releases/download/1.0.3/pers.vocoder712.openutaumobile-universal.apk"
+        },
+        {
+          "name": "pers.vocoder712.openutaumobile-x86_64.apk",
+          "size_bytes": 102725876,
+          "download_count": 200,
+          "url": "https://github.com/vocoder712/OpenUtauMobile/releases/download/1.0.3/pers.vocoder712.openutaumobile-x86_64.apk"
+        }
+      ]
+    },
+    {
+      "tag_name": "1.0.2",
+      "name": "v1.0.2",
+      "published_at": "2025-10-14T15:15:09Z",
+      "draft": false,
+      "prerelease": false,
+      "html_url": "https://github.com/vocoder712/OpenUtauMobile/releases/tag/1.0.2",
+      "has_apk_asset": true,
+      "assets": [
+        {
+          "name": "pers.vocoder712.openutaumobile-arm64-v8a.apk",
+          "size_bytes": 99384134,
+          "download_count": 636,
+          "url": "https://github.com/vocoder712/OpenUtauMobile/releases/download/1.0.2/pers.vocoder712.openutaumobile-arm64-v8a.apk"
+        },
+        {
+          "name": "pers.vocoder712.openutaumobile-universal.apk",
+          "size_bytes": 118533277,
+          "download_count": 345,
+          "url": "https://github.com/vocoder712/OpenUtauMobile/releases/download/1.0.2/pers.vocoder712.openutaumobile-universal.apk"
+        },
+        {
+          "name": "pers.vocoder712.openutaumobile-x86_64.apk",
+          "size_bytes": 101054636,
+          "download_count": 284,
+          "url": "https://github.com/vocoder712/OpenUtauMobile/releases/download/1.0.2/pers.vocoder712.openutaumobile-x86_64.apk"
+        }
+      ]
+    }
+  ],
+  "releases_note": "Hanya rilis v1.x (6; terbaru 1.1.7 @2025-12-31). Tag v2.0.5–v2.0.10 ada tapi TANPA GitHub Release object; distribusi V2 hanya artifact canary (nightly.link dari push dev). APK v1.1.7: arm64 189,868,483 B; universal 250,085,470 B (berat).",
+  "workflows": [
+    {
+      "id": 339908469,
+      "name": "Build All Platforms",
+      "state": "active",
+      "path": ".github/workflows/build-all-platforms.yml",
+      "created_at": "2026-08-22T15:05:41.000+07:00",
+      "updated_at": "2026-08-22T15:05:41.000+07:00"
+    },
+    {
+      "id": 279230488,
+      "name": "Build Android Dev",
+      "state": "active",
+      "path": ".github/workflows/build-android-dev.yml",
+      "created_at": "2026-05-19T10:10:11.000+07:00",
+      "updated_at": "2026-05-19T10:10:11.000+07:00"
+    },
+    {
+      "id": 279212365,
+      "name": "Build and Release",
+      "state": "active",
+      "path": ".github/workflows/main.yml",
+      "created_at": "2026-05-19T09:22:52.000+07:00",
+      "updated_at": "2026-08-28T22:32:34.000+07:00"
+    },
+    {
+      "id": 341899666,
+      "name": "PR Build",
+      "state": "active",
+      "path": ".github/workflows/pr-requirements.yml",
+      "created_at": "2026-08-25T15:21:49.000+07:00",
+      "updated_at": "2026-08-25T15:21:49.000+07:00"
+    },
+    {
+      "id": 322831580,
+      "name": ".github/workflows/test-pr-232.yml",
+      "state": "active",
+      "path": ".github/workflows/test-pr-232.yml",
+      "created_at": "2026-07-29T16:04:53.000+07:00",
+      "updated_at": "2026-07-29T16:04:53.000+07:00"
+    },
+    {
+      "id": 400799403,
+      "name": "PR 405 iOS IPA smoke test",
+      "state": "active",
+      "path": ".github/workflows/test-pr405-ios.yml",
+      "created_at": "2026-10-29T22:46:08.000+07:00",
+      "updated_at": "2026-10-29T22:46:08.000+07:00"
+    },
+    {
+      "id": 318617001,
+      "name": "Copilot",
+      "state": "active",
+      "path": "dynamic/agents/copilot-pull-request-reviewer",
+      "created_at": "2026-07-23T10:51:23.000+07:00",
+      "updated_at": "2026-07-23T10:51:23.000+07:00"
+    },
+    {
+      "id": 204457015,
+      "name": "Copilot coding agent",
+      "state": "active",
+      "path": "dynamic/copilot-swe-agent/copilot",
+      "created_at": "2025-11-06T16:03:44.000+07:00",
+      "updated_at": "2025-11-06T16:03:44.000+07:00"
+    }
+  ],
+  "workflows_note": "Registry GitHub menggabungkan seluruh branch. Tree dev aktif: build-all-platforms.yml, build-android.yml, build-browser.yml, build-ios.yml (workflow_call), main.yml (push dev + workflow_dispatch), pr-requirements.yml (pull_request dev). Master tree: build-all-platforms.yml, main.yml.",
+  "runs_summary": {
+    "fetched_window": "actions/runs?per_page=40 (most recent 40 runs; upstream pihak ketiga; TIDAK dieksekusi DAWN V3)",
+    "total_count_all_history": 336,
+    "third_party_evidence": true,
+    "workflows": {
+      ".github/workflows/pr-requirements.yml": {
+        "runs_in_window": 25,
+        "success": 16,
+        "failure": 9,
+        "cancelled": 0,
+        "latest": {
+          "id": 47528304581,
+          "event": "pull_request",
+          "conclusion": "success",
+          "head_branch": "wwwhat",
+          "head_sha": "3aad6494dc26e042d0d6d88897a6299fee704a6c",
+          "created_at": "2026-12-05T14:02:56Z",
+          "html_url": "https://github.com/vocoder712/OpenUtauMobile/actions/runs/47528304581"
+        },
+        "sample_runs": [
+          {
+            "id": 47528304581,
+            "event": "pull_request",
+            "conclusion": "success",
+            "head_branch": "wwwhat",
+            "head_sha": "3aad6494dc26e042d0d6d88897a6299fee704a6c",
+            "created_at": "2026-12-05T14:02:56Z",
+            "html_url": "https://github.com/vocoder712/OpenUtauMobile/actions/runs/47528304581"
+          },
+          {
+            "id": 47349064926,
+            "event": "pull_request",
+            "conclusion": "success",
+            "head_branch": "ci/update-artifacts-name",
+            "head_sha": "6799ed6a1f50ef086dfa1fcbf7049314249f5447",
+            "created_at": "2026-12-04T13:58:34Z",
+            "html_url": "https://github.com/vocoder712/OpenUtauMobile/actions/runs/47349064926"
+          },
+          {
+            "id": 47270999895,
+            "event": "pull_request",
+            "conclusion": "success",
+            "head_branch": "chore/upgrade-dotnet11",
+            "head_sha": "34175b9b4398c888700d6b2e7e3e8764f24763b1",
+            "created_at": "2026-12-04T05:03:17Z",
+            "html_url": "https://github.com/vocoder712/OpenUtauMobile/actions/runs/47270999895"
+          },
+          {
+            "id": 47268046259,
+            "event": "pull_request",
+            "conclusion": "failure",
+            "head_branch": "chore/upgrade-dotnet11",
+            "head_sha": "8cfc84481ecbde47238f40852c49908b98aaf3e9",
+            "created_at": "2026-12-04T04:38:24Z",
+            "html_url": "https://github.com/vocoder712/OpenUtauMobile/actions/runs/47268046259"
+          },
+          {
+            "id": 47139909060,
+            "event": "pull_request",
+            "conclusion": "success",
+            "head_branch": "chore/plugin-version-check",
+            "head_sha": "4859cf273b6fe6567257da9054e1407d0bc77c17",
+            "created_at": "2026-12-03T15:33:08Z",
+            "html_url": "https://github.com/vocoder712/OpenUtauMobile/actions/runs/47139909060"
+          },
+          {
+            "id": 46644800866,
+            "event": "pull_request",
+            "conclusion": "success",
+            "head_branch": "feature/more-settings",
+            "head_sha": "6ce2f5b605288bb39d87c51cf80bb7bb99389482",
+            "created_at": "2026-12-01T12:18:20Z",
+            "html_url": "https://github.com/vocoder712/OpenUtauMobile/actions/runs/46644800866"
+          }
+        ]
+      },
+      ".github/workflows/main.yml": {
+        "runs_in_window": 15,
+        "success": 14,
+        "failure": 0,
+        "cancelled": 1,
+        "latest": {
+          "id": 47354743286,
+          "event": "push",
+          "conclusion": "success",
+          "head_branch": "dev",
+          "head_sha": "1d354f06115cbcee1bab36d6c446213481965ab4",
+          "created_at": "2026-12-04T14:30:53Z",
+          "html_url": "https://github.com/vocoder712/OpenUtauMobile/actions/runs/47354743286"
+        },
+        "sample_runs": [
+          {
+            "id": 47354743286,
+            "event": "push",
+            "conclusion": "success",
+            "head_branch": "dev",
+            "head_sha": "1d354f06115cbcee1bab36d6c446213481965ab4",
+            "created_at": "2026-12-04T14:30:53Z",
+            "html_url": "https://github.com/vocoder712/OpenUtauMobile/actions/runs/47354743286"
+          },
+          {
+            "id": 47273601747,
+            "event": "push",
+            "conclusion": "success",
+            "head_branch": "dev",
+            "head_sha": "3248f8c4bfb02ee50184ac7c981b4b4be9742ad3",
+            "created_at": "2026-12-04T05:24:16Z",
+            "html_url": "https://github.com/vocoder712/OpenUtauMobile/actions/runs/47273601747"
+          },
+          {
+            "id": 47147077502,
+            "event": "workflow_dispatch",
+            "conclusion": "success",
+            "head_branch": "dev",
+            "head_sha": "4488c34898ce610f26cb37108731282f3b3aaf5a",
+            "created_at": "2026-12-03T16:08:45Z",
+            "html_url": "https://github.com/vocoder712/OpenUtauMobile/actions/runs/47147077502"
+          },
+          {
+            "id": 47145570262,
+            "event": "workflow_dispatch",
+            "conclusion": "cancelled",
+            "head_branch": "dev",
+            "head_sha": "4488c34898ce610f26cb37108731282f3b3aaf5a",
+            "created_at": "2026-12-03T16:01:17Z",
+            "html_url": "https://github.com/vocoder712/OpenUtauMobile/actions/runs/47145570262"
+          },
+          {
+            "id": 47142373209,
+            "event": "push",
+            "conclusion": "success",
+            "head_branch": "dev",
+            "head_sha": "4488c34898ce610f26cb37108731282f3b3aaf5a",
+            "created_at": "2026-12-03T15:45:24Z",
+            "html_url": "https://github.com/vocoder712/OpenUtauMobile/actions/runs/47142373209"
+          },
+          {
+            "id": 46647256952,
+            "event": "push",
+            "conclusion": "success",
+            "head_branch": "dev",
+            "head_sha": "adeb304696d889735e2883851c6c10f7a8cb4741",
+            "created_at": "2026-12-01T12:33:07Z",
+            "html_url": "https://github.com/vocoder712/OpenUtauMobile/actions/runs/46647256952"
+          }
+        ]
+      }
+    }
+  },
+  "packages": [
+    {
+      "name": "Microsoft.Maui.Controls",
+      "version": "9.0.100",
+      "branch": "master",
+      "project": "OpenUtauMobile/OpenUtauMobile.csproj",
+      "license": "MIT",
+      "verified_via": "NuGet registration/nuspec expression",
+      "role": "MAUI UI framework (V1 legacy)"
+    },
+    {
+      "name": "CommunityToolkit.Maui",
+      "version": "11.2.0",
+      "branch": "master",
+      "project": "OpenUtauMobile/OpenUtauMobile.csproj",
+      "license": "MIT",
+      "verified_via": "NuGet registration API",
+      "role": "MAUI controls/extensions"
+    },
+    {
+      "name": "CommunityToolkit.Mvvm",
+      "version": "8.4.0",
+      "branch": "master",
+      "project": "OpenUtauMobile/OpenUtauMobile.csproj",
+      "license": "MIT",
+      "verified_via": "NuGet registration API",
+      "role": "MVVM helpers"
+    },
+    {
+      "name": "ReactiveUI.Maui",
+      "version": "20.2.45",
+      "branch": "master",
+      "project": "OpenUtauMobile/OpenUtauMobile.csproj",
+      "license": "MIT",
+      "verified_via": "NuGet registration API",
+      "role": "ReactiveUI MAUI bridge"
+    },
+    {
+      "name": "ReactiveUI",
+      "version": "20.2.45",
+      "branch": "master",
+      "project": "OpenUtauMobile/OpenUtauMobile.csproj",
+      "license": "MIT",
+      "verified_via": "NuGet registration API",
+      "role": "Reactive core"
+    },
+    {
+      "name": "ReactiveUI.Fody",
+      "version": "19.5.41",
+      "branch": "master",
+      "project": "OpenUtauMobile/OpenUtauMobile.csproj",
+      "license": "MIT",
+      "verified_via": "NuGet registration API",
+      "role": "Reactive weaving"
+    },
+    {
+      "name": "SkiaSharp.Views.Maui.Controls",
+      "version": "3.119.0-stable.1",
+      "branch": "master",
+      "project": "OpenUtauMobile/OpenUtauMobile.csproj",
+      "license": "VERSION_NOT_FOUND",
+      "verified_via": "NuGet registration; normalized 3.119.0-stable.1+3.119.0 expression MIT",
+      "role": "2D canvas (piano roll)"
+    },
+    {
+      "name": "SharpCompress",
+      "version": "0.38.0",
+      "branch": "master",
+      "project": "OpenUtauMobile/OpenUtauMobile.csproj; OpenUtau.Core.csproj",
+      "license": "MIT",
+      "verified_via": "NuGet registration API",
+      "role": "voicebank ZIP"
+    },
+    {
+      "name": "Serilog.Sinks.Console",
+      "version": "6.0.0",
+      "branch": "master",
+      "project": "OpenUtauMobile/OpenUtauMobile.csproj",
+      "license": "Apache-2.0",
+      "verified_via": "NuGet registration API",
+      "role": "logging"
+    },
+    {
+      "name": "Serilog.Sinks.File",
+      "version": "6.0.0",
+      "branch": "master",
+      "project": "OpenUtauMobile/OpenUtauMobile.csproj",
+      "license": "Apache-2.0",
+      "verified_via": "NuGet registration API",
+      "role": "logging to file"
+    },
+    {
+      "name": "Serilog.Sinks.Debug",
+      "version": "3.0.0",
+      "branch": "master",
+      "project": "OpenUtauMobile/OpenUtauMobile.csproj",
+      "license": "Apache-2.0",
+      "verified_via": "NuGet registration API",
+      "role": "debug logging"
+    },
+    {
+      "name": "Vapolia.Svg",
+      "version": "1.0.5",
+      "branch": "master",
+      "project": "OpenUtauMobile/OpenUtauMobile.csproj",
+      "license": "perlu audit saat spike (nuspec <license type=\"file\">LICENSE</license>; tanpa SPDX expression)",
+      "verified_via": "flatcontainer nuspec; isi LICENSE belum dibongkar",
+      "role": "SVG images"
+    },
+    {
+      "name": "Microsoft.Extensions.Logging.Debug",
+      "version": "9.0.8",
+      "branch": "master",
+      "project": "OpenUtauMobile/OpenUtauMobile.csproj",
+      "license": "perlu audit saat spike",
+      "verified_via": "tidak dikueri pada pass ini",
+      "role": "logging"
+    },
+    {
+      "name": "Serilog",
+      "version": "4.1.0",
+      "branch": "master",
+      "project": "OpenUtau.Core/OpenUtau.Core.csproj",
+      "license": "Apache-2.0",
+      "verified_via": "NuGet registration API",
+      "role": "logging core"
+    },
+    {
+      "name": "Melanchall.DryWetMidi",
+      "version": "7.2.0",
+      "branch": "master",
+      "project": "OpenUtau.Core/OpenUtau.Core.csproj",
+      "license": "MIT",
+      "verified_via": "NuGet registration API",
+      "role": "MIDI model"
+    },
+    {
+      "name": "Newtonsoft.Json",
+      "version": "13.0.3",
+      "branch": "master",
+      "project": "OpenUtau.Core/OpenUtau.Core.csproj",
+      "license": "MIT",
+      "verified_via": "NuGet registration API",
+      "role": "JSON (USTX)"
+    },
+    {
+      "name": "Microsoft.ML.OnnxRuntime",
+      "version": "1.16.0",
+      "branch": "master",
+      "project": "OpenUtau.Core/OpenUtau.Core.csproj",
+      "license": "perlu audit saat spike (nuspec license file; tanpa SPDX expression)",
+      "verified_via": "flatcontainer nuspec",
+      "role": "ONNX inference (Crepe/Vogen)"
+    },
+    {
+      "name": "Microsoft.ML.OnnxRuntime.Managed",
+      "version": "1.22.1",
+      "branch": "master",
+      "project": "OpenUtau.Core/OpenUtau.Core.csproj",
+      "license": "perlu audit saat spike",
+      "verified_via": "tidak dikueri",
+      "role": "ONNX wrapper"
+    },
+    {
+      "name": "Microsoft.ML.OnnxRuntime.DirectML",
+      "version": "1.16.3",
+      "branch": "master",
+      "project": "OpenUtau.Core/OpenUtau.Core.csproj",
+      "license": "perlu audit saat spike",
+      "verified_via": "tidak dikueri",
+      "role": "Windows GPU"
+    },
+    {
+      "name": "NumSharp",
+      "version": "0.30.0",
+      "branch": "master",
+      "project": "OpenUtau.Core/OpenUtau.Core.csproj",
+      "license": "perlu audit saat spike (nuspec license file; tanpa SPDX expression)",
+      "verified_via": "flatcontainer nuspec",
+      "role": "numerics"
+    },
+    {
+      "name": "NAudio.Core",
+      "version": "2.2.1",
+      "branch": "master",
+      "project": "OpenUtau.Core/OpenUtau.Core.csproj",
+      "license": "perlu audit saat spike",
+      "verified_via": "tidak dikueri",
+      "role": "audio I/O"
+    },
+    {
+      "name": "NAudio.Vorbis",
+      "version": "1.5.0",
+      "branch": "master",
+      "project": "OpenUtau.Core/OpenUtau.Core.csproj",
+      "license": "perlu audit saat spike",
+      "verified_via": "tidak dikueri",
+      "role": "Vorbis"
+    },
+    {
+      "name": "NWaves",
+      "version": "0.9.6",
+      "branch": "master",
+      "project": "OpenUtau.Core/OpenUtau.Core.csproj",
+      "license": "perlu audit saat spike",
+      "verified_via": "tidak dikueri",
+      "role": "DSP"
+    },
+    {
+      "name": "NetMQ",
+      "version": "4.0.1.13",
+      "branch": "master",
+      "project": "OpenUtau.Core/OpenUtau.Core.csproj",
+      "license": "perlu audit saat spike",
+      "verified_via": "tidak dikueri",
+      "role": "external engine messaging"
+    },
+    {
+      "name": "YamlDotNet",
+      "version": "15.1.2",
+      "branch": "master",
+      "project": "OpenUtau.Core/OpenUtau.Core.csproj",
+      "license": "perlu audit saat spike",
+      "verified_via": "tidak dikueri",
+      "role": "voicebank YAML"
+    },
+    {
+      "name": "Microsoft.Maui.Essentials",
+      "version": "9.0.30",
+      "branch": "master",
+      "project": "OpenUtau.Core/OpenUtau.Core.csproj",
+      "license": "perlu audit saat spike",
+      "verified_via": "tidak dikueri",
+      "role": "platform APIs"
+    },
+    {
+      "name": "Avalonia.Android",
+      "version": "12.2.0",
+      "branch": "dev",
+      "project": "OpenUtauMobile.Android/OpenUtauMobile.Android.csproj (AvaloniaVersion, Directory.Build.props)",
+      "license": "MIT",
+      "verified_via": "NuGet nuspec expression MIT",
+      "role": "V2 Android UI host (bukan MAUI)"
+    },
+    {
+      "name": "Xamarin.AndroidX.Core.SplashScreen",
+      "version": "1.0.1.1",
+      "branch": "dev",
+      "project": "OpenUtauMobile.Android/OpenUtauMobile.Android.csproj",
+      "license": "MIT AND Apache-2.0",
+      "verified_via": "NuGet nuspec expression",
+      "role": "splash screen"
+    },
+    {
+      "name": "Microsoft.ML.OnnxRuntime",
+      "version": "1.29.0",
+      "branch": "dev",
+      "project": "OpenUtauMobile.Android/OpenUtauMobile.Android.csproj",
+      "license": "perlu audit saat spike (nuspec license file; tanpa SPDX expression)",
+      "verified_via": "flatcontainer nuspec",
+      "role": "ONNX Runtime Android AAR (NNAPI conditional)"
+    },
+    {
+      "name": "SharpCompress",
+      "version": "0.48.1",
+      "branch": "dev",
+      "project": "OpenUtau.Core/OpenUtau.Core.csproj",
+      "license": "MIT",
+      "verified_via": "NuGet registration API",
+      "role": "voicebank ZIP"
+    },
+    {
+      "name": "Serilog",
+      "version": "4.1.0",
+      "branch": "dev",
+      "project": "OpenUtau.Core/OpenUtau.Core.csproj",
+      "license": "Apache-2.0",
+      "verified_via": "NuGet registration API",
+      "role": "logging"
+    },
+    {
+      "name": "SDL3-CS",
+      "version": "3.4.14",
+      "branch": "dev",
+      "project": "OpenUtau.Core/OpenUtau.Core.csproj",
+      "license": "perlu audit saat spike",
+      "verified_via": "tidak dikueri",
+      "role": "native audio/windowing bindings"
+    },
+    {
+      "name": "Jint",
+      "version": "4.17.0",
+      "branch": "dev",
+      "project": "OpenUtau.Core/OpenUtau.Core.csproj",
+      "license": "perlu audit saat spike",
+      "verified_via": "tidak dikueri",
+      "role": "JS scripting (plugins)"
+    },
+    {
+      "name": "NeoLua",
+      "version": "1.3.19",
+      "branch": "dev",
+      "project": "OpenUtau.Core/OpenUtau.Core.csproj",
+      "license": "perlu audit saat spike",
+      "verified_via": "tidak dikueri",
+      "role": "Lua scripting"
+    },
+    {
+      "name": "FftFlat",
+      "version": "1.0.1",
+      "branch": "dev",
+      "project": "OpenUtau.Core/OpenUtau.Core.csproj",
+      "license": "perlu audit saat spike",
+      "verified_via": "tidak dikueri",
+      "role": "FFT DSP"
+    },
+    {
+      "name": "SharpJaad",
+      "version": "0.1.1",
+      "branch": "dev",
+      "project": "OpenUtau.Core/OpenUtau.Core.csproj",
+      "license": "perlu audit saat spike",
+      "verified_via": "tidak dikueri",
+      "role": "AAC decoder"
+    },
+    {
+      "name": "SharpJaad.AAC",
+      "version": "0.1.1",
+      "branch": "dev",
+      "project": "OpenUtau.Core/OpenUtau.Core.csproj",
+      "license": "perlu audit saat spike",
+      "verified_via": "tidak dikueri",
+      "role": "AAC decoder"
+    },
+    {
+      "name": "Microsoft.ML.OnnxRuntime.Managed",
+      "version": "1.29.0",
+      "branch": "dev",
+      "project": "OpenUtau.Core/OpenUtau.Core.csproj",
+      "license": "perlu audit saat spike",
+      "verified_via": "tidak dikueri",
+      "role": "ONNX wrapper"
+    }
+  ],
+  "packages_note": "Lisensi terverifikasi dari NuGet registration/nuspec bila ada SPDX expression; lainnya 'perlu audit saat spike' dan tidak diasumsikan. Full transitive closure (AndroidX, SkiaSharp native, ONNX AAR/NDK, NAudio, dsb.) baru bisa diaudit setelah `dotnet restore` di spike.",
+  "issues_evidence": [
+    {
+      "number": 435,
+      "title": "[Bug]: My cursor won't move and there is no sound",
+      "state": "open",
+      "labels": [
+        "bug"
+      ],
+      "created_at": "2026-12-12T11:34:50Z",
+      "closed_at": null,
+      "comments": 0,
+      "html_url": "https://github.com/vocoder712/OpenUtauMobile/issues/435",
+      "theme": "startup / no sound"
+    },
+    {
+      "number": 431,
+      "title": "Why open Utau mobile crushing on me ??????",
+      "state": "open",
+      "labels": [],
+      "created_at": "2026-12-04T11:02:08Z",
+      "closed_at": null,
+      "comments": 2,
+      "html_url": "https://github.com/vocoder712/OpenUtauMobile/issues/431",
+      "theme": "crash report"
+    },
+    {
+      "number": 410,
+      "title": "Multiple Voicebank Compatibility Issues in OpenUtau Mobile V2",
+      "state": "open",
+      "labels": [],
+      "created_at": "2026-11-11T11:02:49Z",
+      "closed_at": null,
+      "comments": 0,
+      "html_url": "https://github.com/vocoder712/OpenUtauMobile/issues/410",
+      "theme": "V2 voicebank compatibility"
+    },
+    {
+      "number": 318,
+      "title": "[Bug]: “最近打开”列表每次重启会重置至空",
+      "state": "open",
+      "labels": [
+        "bug"
+      ],
+      "created_at": "2026-09-06T06:50:05Z",
+      "closed_at": null,
+      "comments": 0,
+      "html_url": "https://github.com/vocoder712/OpenUtauMobile/issues/318",
+      "theme": "startup persistence: recent list resets"
+    },
+    {
+      "number": 278,
+      "title": "[Bug]: Openutau Mobile V2 \"Import Track/UST\" not working?",
+      "state": "open",
+      "labels": [
+        "bug"
+      ],
+      "created_at": "2026-08-23T16:25:25Z",
+      "closed_at": null,
+      "comments": 1,
+      "html_url": "https://github.com/vocoder712/OpenUtauMobile/issues/278",
+      "theme": "USTX / Import Track failure"
+    },
+    {
+      "number": 265,
+      "title": "[Bug]:System.DllNotFoundException: worldline    at OpenUtau.Core.Render.Worldline.PhraseSynth.Dispose(Boolean disposing) in /Users/runner/work/OpenUtauMobile/OpenUtauMobile/OpenUtau.Core/Render/Worldline.cs:line 345",
+      "state": "open",
+      "labels": [
+        "bug"
+      ],
+      "created_at": "2026-08-12T03:48:52Z",
+      "closed_at": null,
+      "comments": 0,
+      "html_url": "https://github.com/vocoder712/OpenUtauMobile/issues/265",
+      "theme": "native crash: DllNotFoundException worldline"
+    },
+    {
+      "number": 253,
+      "title": "[Bug]: button \"Confir\" and \"Save\" in settings doesn't works",
+      "state": "open",
+      "labels": [
+        "bug"
+      ],
+      "created_at": "2026-07-25T11:24:13Z",
+      "closed_at": null,
+      "comments": 0,
+      "html_url": "https://github.com/vocoder712/OpenUtauMobile/issues/253",
+      "theme": "settings Save button broken"
+    },
+    {
+      "number": 215,
+      "title": "Ustx import not working",
+      "state": "open",
+      "labels": [
+        "bug"
+      ],
+      "created_at": "2026-05-28T19:44:29Z",
+      "closed_at": null,
+      "comments": 3,
+      "html_url": "https://github.com/vocoder712/OpenUtauMobile/issues/215",
+      "theme": "USTX import failure"
+    },
+    {
+      "number": 245,
+      "title": "[Bug]: vb not playing any sound!!!",
+      "state": "open",
+      "labels": [
+        "bug"
+      ],
+      "created_at": "2026-07-21T14:12:02Z",
+      "closed_at": null,
+      "comments": 9,
+      "html_url": "https://github.com/vocoder712/OpenUtauMobile/issues/245",
+      "theme": "voicebank no playback"
+    },
+    {
+      "number": 237,
+      "title": "[Bug]: Index Out of Range error",
+      "state": "open",
+      "labels": [
+        "bug"
+      ],
+      "created_at": "2026-07-07T06:39:14Z",
+      "closed_at": null,
+      "comments": 2,
+      "html_url": "https://github.com/vocoder712/OpenUtauMobile/issues/237",
+      "theme": "crash: IndexOutOfRange"
+    },
+    {
+      "number": 224,
+      "title": "When a specific UTAU voice bank attempts to sing, an error code appears and it does not play.",
+      "state": "open",
+      "labels": [
+        "bug"
+      ],
+      "created_at": "2026-06-06T11:15:53Z",
+      "closed_at": null,
+      "comments": 3,
+      "html_url": "https://github.com/vocoder712/OpenUtauMobile/issues/224",
+      "theme": "voicebank playback error code"
+    },
+    {
+      "number": 415,
+      "title": "[Bug]: 在新建项目中导入轨道之后无法保存项目和退出",
+      "state": "closed",
+      "labels": [
+        "bug"
+      ],
+      "created_at": "2026-11-21T04:07:13Z",
+      "closed_at": "2026-11-25T10:53:14Z",
+      "comments": 1,
+      "html_url": "https://github.com/vocoder712/OpenUtauMobile/issues/415",
+      "theme": "cannot save project after import (closed)"
+    }
+  ],
+  "issues_note": "Maks 12 judul relevan dari open(50)+closed(20) terbaru; tidak ada judul ber-keyword 'memory'; peringatan memori berasal dari README master. Jangan klaim stabilitas produksi.",
+  "native_binaries": [
+    {
+      "branch": "master",
+      "path": "OpenUtauMobile/Platforms/Android/Lib/arm64-v8a/libworldline.so",
+      "size_bytes": 6506648,
+      "committed_binary": true,
+      "build_source_available_in_repo": false,
+      "license": "tidak tercatat di tree master",
+      "status": "BLOCKED-audit: jangan dipakai ulang sebelum asal binary, toolchain, lisensi, hash dicocokkan"
+    },
+    {
+      "branch": "master",
+      "path": "OpenUtauMobile/Platforms/Android/Lib/armeabi-v7a/libworldline.so",
+      "size_bytes": 4024364,
+      "committed_binary": true,
+      "build_source_available_in_repo": false,
+      "license": "tidak tercatat",
+      "status": "BLOCKED-audit"
+    },
+    {
+      "branch": "master",
+      "path": "OpenUtauMobile/Platforms/Android/Lib/x86/libworldline.so",
+      "size_bytes": 5423620,
+      "committed_binary": true,
+      "build_source_available_in_repo": false,
+      "license": "tidak tercatat",
+      "status": "BLOCKED-audit"
+    },
+    {
+      "branch": "master",
+      "path": "OpenUtauMobile/Platforms/Android/Lib/x86_64/libworldline.so",
+      "size_bytes": 6205688,
+      "committed_binary": true,
+      "build_source_available_in_repo": false,
+      "license": "tidak tercatat",
+      "status": "BLOCKED-audit"
+    },
+    {
+      "branch": "dev",
+      "path": "native/upstream_cpp/worldline/ (C++ sources, frozen)",
+      "committed_binary": false,
+      "build_source_available_in_repo": true,
+      "upstream_revision": "08222cb7c48c4ab47faa34a6efc34e2c00898a1e",
+      "license": "MIT (native/worldline/LICENSE.worldline.txt; Copyright (c) 2014 StAkira)",
+      "build": "Bazelisk 1.29.0 + Python 3.13 (.github/actions/setup-worldline); Android NDK 30.0.16248370; output artifacts/native/<RID>/",
+      "status": "provenance sumber terdokumentasi; binary dibangun CI, tidak dikomit"
+    },
+    {
+      "branch": "dev",
+      "path": "native/worldline/ (BUILD.bazel, MODULE.bazel, adapt_build.py, static_toolchain.bzl, upstream-revision.txt)",
+      "committed_binary": false,
+      "build_source_available_in_repo": true,
+      "license": "MIT adapter; MODULE.bazel.lock membekukan dependensi",
+      "status": "audit adapter + lockfile saat spike"
+    },
+    {
+      "branch": "dev",
+      "path": "OpenUtau.Core/Analysis/Crepe/tiny.onnx",
+      "size_bytes": 1955909,
+      "committed_binary": true,
+      "kind": "ONNX model (Crepe F0)",
+      "status": "model; lisensi distributor diaudit terpisah"
+    },
+    {
+      "branch": "dev",
+      "path": "OpenUtau.Core/Vogen/Data/{f0,g2p,po}.{man,yue}.onnx",
+      "committed_binary": true,
+      "kind": "ONNX models (Vogen)",
+      "status": "model; lisensi distributor diaudit terpisah"
+    }
+  ],
+  "desktop_reference": {
+    "full_name": "openutau/OpenUtau",
+    "html_url": "https://github.com/openutau/OpenUtau",
+    "license_spdx": "MIT",
+    "default_branch": "master",
+    "head_sha": "5177f468ae50e19205981de7fd11a84cbb718eec",
+    "commit_date": "2026-12-13T23:57:02Z",
+    "commit_message": "Use the selected built-in wavtool in ClassicRenderer.RenderInternal",
+    "pushed_at": "2026-12-14T00:03:59Z",
+    "stars": 4739,
+    "open_issues": 160,
+    "note": "Desktop Windows/macOS/Linux; BUKAN Android; referensi arsitektur USTX, bukan komponen portabel"
+  },
+  "sources": [
+    {
+      "what": "repo metadata",
+      "url": "https://api.github.com/repos/vocoder712/OpenUtauMobile"
+    },
+    {
+      "what": "branches master/dev",
+      "url": "https://api.github.com/repos/vocoder712/OpenUtauMobile/branches"
+    },
+    {
+      "what": "compare master...dev",
+      "url": "https://api.github.com/repos/vocoder712/OpenUtauMobile/compare/master...dev"
+    },
+    {
+      "what": "commits master/dev",
+      "url": "https://api.github.com/repos/vocoder712/OpenUtauMobile/commits"
+    },
+    {
+      "what": "tags",
+      "url": "https://api.github.com/repos/vocoder712/OpenUtauMobile/tags?per_page=100"
+    },
+    {
+      "what": "releases + assets",
+      "url": "https://api.github.com/repos/vocoder712/OpenUtauMobile/releases?per_page=100"
+    },
+    {
+      "what": "workflows registry",
+      "url": "https://api.github.com/repos/vocoder712/OpenUtauMobile/actions/workflows?per_page=100"
+    },
+    {
+      "what": "runs last 40",
+      "url": "https://api.github.com/repos/vocoder712/OpenUtauMobile/actions/runs?per_page=40"
+    },
+    {
+      "what": "dev tree recursive",
+      "url": "https://api.github.com/repos/vocoder712/OpenUtauMobile/git/trees/dev?recursive=1"
+    },
+    {
+      "what": "master tree recursive",
+      "url": "https://api.github.com/repos/vocoder712/OpenUtauMobile/git/trees/master?recursive=1"
+    },
+    {
+      "what": "dev LICENSE",
+      "url": "https://raw.githubusercontent.com/vocoder712/OpenUtauMobile/dev/LICENSE"
+    },
+    {
+      "what": "master LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/vocoder712/OpenUtauMobile/master/LICENSE.txt"
+    },
+    {
+      "what": "dev THIRD_PARTY_NOTICES.md",
+      "url": "https://raw.githubusercontent.com/vocoder712/OpenUtauMobile/dev/THIRD_PARTY_NOTICES.md"
+    },
+    {
+      "what": "dev LICENSE.worldline.txt (MIT)",
+      "url": "https://raw.githubusercontent.com/vocoder712/OpenUtauMobile/dev/native/worldline/LICENSE.worldline.txt"
+    },
+    {
+      "what": "dev upstream-revision.txt",
+      "url": "https://raw.githubusercontent.com/vocoder712/OpenUtauMobile/dev/native/worldline/upstream-revision.txt"
+    },
+    {
+      "what": "dev README.md",
+      "url": "https://raw.githubusercontent.com/vocoder712/OpenUtauMobile/dev/README.md"
+    },
+    {
+      "what": "master README.md (instability/memory warning)",
+      "url": "https://raw.githubusercontent.com/vocoder712/OpenUtauMobile/master/README.md"
+    },
+    {
+      "what": "dev Android csproj",
+      "url": "https://raw.githubusercontent.com/vocoder712/OpenUtauMobile/dev/OpenUtauMobile.Android/OpenUtauMobile.Android.csproj"
+    },
+    {
+      "what": "dev Directory.Build.props",
+      "url": "https://raw.githubusercontent.com/vocoder712/OpenUtauMobile/dev/Directory.Build.props"
+    },
+    {
+      "what": "dev global.json",
+      "url": "https://raw.githubusercontent.com/vocoder712/OpenUtauMobile/dev/global.json"
+    },
+    {
+      "what": "dev build-android.yml",
+      "url": "https://github.com/vocoder712/OpenUtauMobile/blob/dev/.github/workflows/build-android.yml"
+    },
+    {
+      "what": "dev pr-requirements.yml",
+      "url": "https://github.com/vocoder712/OpenUtauMobile/blob/dev/.github/workflows/pr-requirements.yml"
+    },
+    {
+      "what": "issues open",
+      "url": "https://api.github.com/repos/vocoder712/OpenUtauMobile/issues?state=open&per_page=50"
+    },
+    {
+      "what": "issues closed",
+      "url": "https://api.github.com/repos/vocoder712/OpenUtauMobile/issues?state=closed&per_page=20"
+    },
+    {
+      "what": "NuGet registration",
+      "url": "https://api.nuget.org/v3/registration5-gz-semver2/"
+    },
+    {
+      "what": "NuGet flatcontainer nuspec",
+      "url": "https://api.nuget.org/v3-flatcontainer/"
+    },
+    {
+      "what": "desktop openutau/OpenUtau",
+      "url": "https://api.github.com/repos/openutau/OpenUtau"
+    }
+  ],
+  "structure": {
+    "compared_master_tree_file": "docs/research/raw/openutau-mobile-tree.txt (643 entries, snapshot V1 master)",
+    "master": {
+      "entries": 643,
+      "csproj": [
+        "OpenUtau.Core/OpenUtau.Core.csproj",
+        "OpenUtau.Plugin.Builtin/OpenUtau.Plugin.Builtin.csproj",
+        "OpenUtauMobile/OpenUtauMobile.csproj"
+      ],
+      "android_platform_dir": "OpenUtauMobile/Platforms/Android/",
+      "native_so": [
+        {
+          "path": "OpenUtauMobile/Platforms/Android/Lib/arm64-v8a/libworldline.so",
+          "size_bytes": 6506648
+        },
+        {
+          "path": "OpenUtauMobile/Platforms/Android/Lib/armeabi-v7a/libworldline.so",
+          "size_bytes": 4024364
+        },
+        {
+          "path": "OpenUtauMobile/Platforms/Android/Lib/x86/libworldline.so",
+          "size_bytes": 5423620
+        },
+        {
+          "path": "OpenUtauMobile/Platforms/Android/Lib/x86_64/libworldline.so",
+          "size_bytes": 6205688
+        }
+      ],
+      "workflows": [
+        ".github/workflows/build-all-platforms.yml",
+        ".github/workflows/main.yml"
+      ]
+    },
+    "dev": {
+      "entries": 1459,
+      "csproj": [
+        "OpenUtau.Core/OpenUtau.Core.csproj",
+        "OpenUtau.Plugin.Builtin/OpenUtau.Plugin.Builtin.csproj",
+        "OpenUtauMobile/OpenUtauMobile.csproj",
+        "OpenUtauMobile.Android/OpenUtauMobile.Android.csproj",
+        "OpenUtauMobile.Browser/OpenUtauMobile.Browser.csproj",
+        "OpenUtauMobile.DesktopUI/OpenUtauMobile.DesktopUI.csproj",
+        "OpenUtauMobile.Linux/OpenUtauMobile.Linux.csproj",
+        "OpenUtauMobile.MacOS/OpenUtauMobile.MacOS.csproj",
+        "OpenUtauMobile.Plugin.Abstractions/OpenUtauMobile.Plugin.Abstractions.csproj",
+        "OpenUtauMobile.Plugin.Renderers/OpenUtauMobile.Plugin.Renderers.csproj",
+        "OpenUtauMobile.Windows/OpenUtauMobile.Windows.csproj",
+        "OpenUtauMobile.iOS/OpenUtauMobile.iOS.csproj"
+      ],
+      "android_platform_dir": "tidak ada OpenUtauMobile/Platforms/Android; resource Android di OpenUtauMobile.Android/Resources/ (Icon.png)",
+      "native_so": "tidak ada .so/.dll/.dylib yang dikomit; dibangun dari sumber oleh Bazel saat build",
+      "native_dirs": [
+        "native/worldline/",
+        "native/upstream_cpp/worldline/",
+        "native/game/"
+      ],
+      "workflows": [
+        ".github/workflows/main.yml",
+        ".github/workflows/pr-requirements.yml",
+        ".github/workflows/build-all-platforms.yml",
+        ".github/workflows/build-android.yml",
+        ".github/workflows/build-browser.yml",
+        ".github/workflows/build-ios.yml"
+      ],
+      "new_root_paths": [
+        "THIRD_PARTY_NOTICES.md",
+        "Directory.Build.props",
+        "Directory.Build.targets",
+        "global.json",
+        "licenses/",
+        "native/",
+        "docs/",
+        "AGENTS.md",
+        "CONTRIBUTING.md",
+        ".agents/"
+      ]
+    },
+    "v2_change_summary": "V2 memisahkan 12 proyek per-platform, mengganti MAUI dengan Avalonia 12.2.0, memindahkan worldline ke sumber C++ Bazel (tanpa binary dikomit), menambah audit lisensi (THIRD_PARTY_NOTICES + licenses/), dan menaikkan min Android ke API 24 dengan TFM net11.0-android37.0; master tetap V1 .NET 9 MAUI legacy dengan .so pra-built."
+  }
+}

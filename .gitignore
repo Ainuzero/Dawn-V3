@@ -27,6 +27,17 @@ secrets.properties
 .DS_Store
 Thumbs.db
 
-# Research scratch clones (bila spike lokal ditambahkan)
-_spikes/
+# Research spike isolates: catatan riset/metadata/workflow dispatch-only diikuti git;
+# hasil build biner, clone sumber, dan artefak transient tetap diabaikan.
+_spikes/**/build/
+_spikes/**/obj/
+_spikes/**/bin/
+_spikes/**/external/
+_spikes/**/.cxx/
+_spikes/**/android/build/
+_spikes/**/*.apk
+_spikes/**/*.aab
+_spikes/**/*.zip
+_spikes/**/*.sf2
+_spikes/**/*.sf3
 dist/

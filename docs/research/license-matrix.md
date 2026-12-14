@@ -18,22 +18,38 @@
 | openutau/OpenUtau (desktop) | MIT (`LICENSE.txt`) | Notice; referensi arsitektur | Riset saja |
 | openvpi/DiffSinger | Apache-2.0 kode | Notices; **model/voicebank terpisah** | Abstraksi render; tidak bundle bobot |
 | google/oboe | Apache-2.0 | Notices | Opsional native |
-| FluidSynth/fluidsynth | **LGPL-2.1** | Relinkable library (dynamic), keep LGPL notice; hindari dependency GPL; jangan static-link ke app tertutup | Defer; proof-build dulu |
-| mackron/miniaudio | MIT **atau** Unlicense (pilih salah satu) | Unlicense: tanpa syarat; MIT: notice | Cadangan |
-| facebookresearch/audiocraft | Kode MIT | — | Tidak dipakai sebagai dependency |
-| magenta/magenta | Apache-2.0 | — | Tidak dipakai dependency |
-| mido/mido | MIT | Tooling Python terpisah | Opsional test backend |
-| google-github-actions/run-gemini-cli | Apache-2.0 | Pin SHA; catalog actions; notices | Workflow ter-gate |
+| FluidSynth/fluidsynth | **LGPL-2.1** (`LICENSE`, terverifikasi; tag `v2.6.4`) | Relinkable library (dynamic), keep LGPL notice; hindari dependency GPL; jangan static-link ke app tertutup | Defer; proof-build dulu (Phase 4) |
+| mackron/miniaudio | **Unlicense (public domain) ATAU MIT-0 (MIT No Attribution)** — file `LICENSE` terverifikasi; API GitHub `NOASSERTION`; bukan MIT standar | Pilih salah satu; keduanya tanpa kewajiban notice; simpan berkas LICENSE saat distribusi | Cadangan ringan |
+| facebookresearch/audiocraft | Kode **MIT** (`LICENSE`); bobot **CC-BY-NC-4.0** (`LICENSE_weights`, lihat section 2) | Kode: notices bila dipakai; bobot: non-komersial | Tidak dipakai sebagai dependency; bobot tidak di-bundle |
+| magenta/magenta | Apache-2.0 (`LICENSE`); **repo archived=true** (recheck 2026-12-14) | Tidak ada pembaruan; tidak dipakai dependency | Riset historis saja |
+| mido/mido | MIT (`LICENSE`; folder `LICENSES/`); tag/PyPI `1.3.3` | Tooling Python terpisah | Opsional test backend |
+| google-github-actions/run-gemini-cli | Apache-2.0 (`LICENSE`) | Pin SHA penuh; catalog actions; notices; secret `GEMINI_API_KEY` hanya di GitHub Secrets | Workflow ter-gate (Phase 2); pin lokal `07d4f8d2ee4a891b5e2541e0ea2c78536ed7147d` |
+
+### 1a. Verifikasi file LICENSE aktual (recheck pass 2, 2026-12-14 via GitHub API + raw file)
+
+| Repo | Berkas lisensi terlihat di commit dipin | API SPDX | Isi / keterangan | Putusan |
+|---|---|---|---|---|
+| openutau/OpenUtau | `LICENSE.txt` | MIT | Teks MIT standar | Riset referensi; notice bila dikutip |
+| openvpi/DiffSinger | `LICENSE` | Apache-2.0 | Apache-2.0 standar; kode saja; model/voicebank terpisah | Tidak bundle bobot |
+| google/oboe | `LICENSE` + `MODULE_LICENSE_APACHE2` | Apache-2.0 | Apache-2.0 standar | Opsional native |
+| FluidSynth/fluidsynth | `LICENSE` | LGPL-2.1 | LGPL-2.1; kewajiban dynamic linking (lihat section D compatibility-matrix) | Defer proof-build |
+| mackron/miniaudio | `LICENSE` | NOASSERTION | Dua alternatif: Unlicense / MIT No Attribution (MIT-0); README "public domain or MIT-0" | Cadangan; pilih satu lisensi saat dipakai |
+| facebookresearch/audiocraft | `LICENSE` + `LICENSE_weights` | MIT (kode) | `LICENSE_weights` = CC-BY-NC 4.0 International (non-komersial) | Kode tidak dipakai; ⛔ bobot jangan bundle |
+| magenta/magenta | `LICENSE` | Apache-2.0 | Apache-2.0; repo archived | Tidak dipakai |
+| mido/mido | `LICENSE`, `LICENSES/` | MIT | MIT standar | Tooling Python |
+| mrbumpy409/GeneralUser-GS | **tidak ada** di root (`GeneralUser-GS.sf2`, `README.md`, `demo MIDIs/`, `documentation/`, `support/`) | null | Tanpa izin tertulis; default all rights reserved | ⛔ Jangan bundle |
+| Meowchestra/SoundFonts | `LICENSE` (prosa; tidak ada `COPYING` meski dirujuk) | NOASSERTION | Klaim MIT untuk teks MS Basic; aset sampel warisan FluidR3 (Frank Wen) + kontribusi pihak ketiga; `Sample_Sources.csv` 227 baris | ⛔ Audit provenance per-sampel sebelum bundle; default unduh in-app |
+| google-github-actions/run-gemini-cli | `LICENSE` | Apache-2.0 | Apache-2.0 standar; TypeScript action | Pin SHA; workflow ter-gate |
 
 ## 2. Model, bobot, dataset, voicebank, sampel (BUKAN otomatis bebas)
 
 | Aset | Status lisensi | Aturan DAWN V3 |
 |---|---|---|
-| Bobot AudioCraft/MusicGen (`LICENSE_weights`) | **CC-BY-NC-4.0** (non-komersial) | Tidak di-bundle ke APK; tidak dijadikan aset wajib |
+| Bobot AudioCraft/MusicGen (`LICENSE_weights`) | **CC-BY-NC-4.0** (non-komersial); berkas terverifikasi ada di root repo per 2026-12-14 (raw: "Attribution-NonCommercial 4.0 International"); `LICENSE` MIT untuk kode tidak mengubah lisensi bobot | ⛔ Tidak di-bundle ke APK; tidak dijadikan aset wajib; bila dipakai hanya via layanan eksternal dan patuh ketentuan non-komersial |
 | Bobot/model DiffSinger | Berkas model/voicebank punya lisensi masing-masing; README DiffSinger: dilarang cloning suara tanpa izin | Registry `VOICEBANK_LICENSES.md`; butuh bukti izin tertulis rekaman, pelatihan, distribusi, output |
 | Voicebank DiffSinger/UTAU/Vogen pihak ketiga | Bervariasi; banyak tidak jelas | Unduh sadar (ZIP), jangan bundle; tampilkan lisensi sebelum install |
-| GeneralUser-GS SoundFont | **Tanpa LICENSE file** di repo | Default "all rights reserved"; dilarang reuse/bundle; hanya rujukan |
-| MS Basic (Meowchestra/SoundFonts) | NOASSERTION; berbasis FluidR3; `Sample_Sources.csv` | Audit per sampel/sumber sebelum dipakai; lebih baik download-in-app |
+| GeneralUser-GS SoundFont | **Tanpa LICENSE/COPYING** di root; contents API 2026-12-14 hanya: `GeneralUser-GS.sf2`, `README.md`, `demo MIDIs/`, `documentation/`, `support/`; API SPDX `null` | Default "all rights reserved"; ⛔ dilarang reuse/bundle; hanya rujukan format; butuh izin resmi tertulis sebelum pemakaian |
+| MS Basic (Meowchestra/SoundFonts) | API `NOASSERTION`; `LICENSE` prosa klaim MIT "as described in COPYING" tetapi `COPYING` tidak ditemukan; sampel warisan FluidR3 (Frank Wen 2000-2002) + FluidR3Mono (Cowgill) + kredit Ethan Winer (2002) & Michael Schorsch (2016) tanpa syarat eksplisit; `Sample_Sources.csv` 227 baris; `samples/` ~1000 entri | ⛔ Jangan bundle sebelum audit provenance per-sampel (kredit, lisensi, checksum SHA-256); lebih baik download-in-app saat dipakai; klaim MIT pada teks repo tidak otomatis mencakup sampel pihak ketiga |
 | Font, ikon, screenshot upstream | Aset dapat melanggar merek | Jangan saling merek/logo OpenUtau/FL/BandLab; pakai ikon Compose/vektor netral |
 
 ## 3. Tabel dependency aktif shell (akan diperbarui `DEPENDENCIES.md` saat build CI pertama)
