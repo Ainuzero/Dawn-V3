@@ -1,0 +1,156 @@
+name: spike-uapmd metadata-check (isolated, no NDK build)
+
+# ISOLATED SPIKE GATE. Dispatch ONLY.
+# This workflow MUST NOT run on push, pull_request, or schedule. It checks out the
+# spike repo, fetches pinned upstream commit metadata from the public GitHub API,
+# and prints documented build prerequisites. It does NOT install an Android SDK /
+# NDK / CMake and does NOT assemble an APK. The manual NDK build slot below is a
+# commented placeholder and must stay disabled until spike-plan.md budget review.
+# Evidence label: any upstream data printed here is THIRD-PARTY evidence from
+# atsushieno/*; it is not a DAWN V3 build result.
+on:
+  workflow_dispatch:
+    inputs:
+      uapmd_ref:
+        description: "Pinned atsushieno/uapmd ref (full SHA recommended)"
+        required: true
+        type: string
+        default: "0e89a09df20fa440b277e2f70495c889941402c8"
+      aap_core_ref:
+        description: "atsushieno/aap-core ref for documentation printout"
+        required: false
+        type: string
+        default: "main"
+      aap_ara_ref:
+        description: "atsushieno/aap-ara ref for documentation printout"
+        required: false
+        type: string
+        default: "main"
+
+permissions:
+  contents: read
+
+jobs:
+  metadata-check:
+    name: Pinned metadata + prerequisites report (no NDK, no APK)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout spike repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Resolve pinned uapmd commit (public API, read-only)
+        env:
+          UAPMD_REF: ${{ inputs.uapmd_ref }}
+        run: |
+          set -euo pipefail
+          # Non-fatal on transient public-API rate limits; the local metadata JSON
+          # step below remains the authoritative green record for this job.
+          curl -sSL -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/atsushieno/uapmd/commits/${UAPMD_REF}" \
+            -o /tmp/uapmd-commit.json || true
+          python3 - <<'PY'
+          import json, os
+          p = "/tmp/uapmd-commit.json"
+          if not os.path.exists(p) or os.path.getsize(p) == 0:
+              print("WARNING: upstream commit metadata unavailable (network/rate limit); see docs/research/raw/uapmd-metadata.json")
+          else:
+              d = json.load(open(p))
+              if isinstance(d, dict) and d.get("sha"):
+                  assert len(d["sha"]) == 40, "expected a full 40-char commit SHA"
+                  print("uapmd full_sha :", d["sha"])
+                  print("committer_date :", d["commit"]["committer"]["date"])
+                  print("author_date    :", d["commit"]["author"]["date"])
+                  print("commit_message :", d["commit"]["message"].splitlines()[0])
+              else:
+                  print("WARNING: upstream commit payload not usable:", str(d)[:200])
+          PY
+
+      - name: Print repository metadata for the three spike repos
+        run: |
+          set -euo pipefail
+          for repo in uapmd aap-core aap-ara; do
+            curl -sSL -H "Accept: application/vnd.github+json" \
+              "https://api.github.com/repos/atsushieno/${repo}" \
+              -o "/tmp/${repo}-repo.json" || true
+          done
+          python3 - <<'PY'
+          import json, os
+          for repo in ["uapmd", "aap-core", "aap-ara"]:
+              p = f"/tmp/{repo}-repo.json"
+              if not os.path.exists(p) or os.path.getsize(p) == 0:
+                  print(f"{repo}: upstream repo metadata unavailable; recorded in docs/research/raw/uapmd-metadata.json")
+                  continue
+              d = json.load(open(p))
+              if not isinstance(d, dict) or "default_branch" not in d:
+                  print(f"{repo}: upstream payload not usable; recorded in docs/research/raw/uapmd-metadata.json")
+                  continue
+              lic = (d.get("license") or {}).get("spdx_id")
+              print(f"{repo}: default_branch={d['default_branch']} archived={d['archived']} "
+                    f"license_spdx={lic} pushed_at={d['pushed_at']} stars={d['stargazers_count']}")
+          PY
+
+      - name: Summarize upstream Android CI runs (THIRD-PARTY label)
+        run: |
+          set -euo pipefail
+          curl -sSL -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/atsushieno/uapmd/actions/workflows/266165839/runs?per_page=30" \
+            -o /tmp/android-runs.json || true
+          python3 - <<'PY'
+          import json, os
+          p = "/tmp/android-runs.json"
+          print("LABEL: third-party upstream evidence (atsushieno/uapmd); NOT a DAWN V3 build")
+          if not os.path.exists(p) or os.path.getsize(p) == 0:
+              print("WARNING: upstream CI summary unavailable live; see docs/research/raw/uapmd-metadata.json -> uapmd.upstream_android_runs")
+          else:
+              d = json.load(open(p))
+              if isinstance(d, dict) and "workflow_runs" in d:
+                  runs = d.get("workflow_runs", [])
+                  succ = [r for r in runs if r["conclusion"] == "success"]
+                  fail = [r for r in runs if r["conclusion"] == "failure"]
+                  print(f"workflow 'build android' total_count={d.get('total_count')} "
+                        f"success_in_page={len(succ)} failure_in_page={len(fail)}")
+                  latest = succ[0] if succ else None
+                  if latest:
+                      print("latest_success:", latest["id"], latest["created_at"], latest["head_sha"], latest["html_url"])
+                  for r in fail[:3]:
+                      print("failure:", r["id"], r["created_at"], r["head_sha"], r["html_url"])
+              else:
+                  print("WARNING: upstream CI payload not usable; see docs/research/raw/uapmd-metadata.json")
+          PY
+
+      - name: Print build prerequisites recorded in research metadata (documentation only)
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json
+          d = json.load(open("docs/research/raw/uapmd-metadata.json"))
+          u = d["uapmd"]
+          print("HEAD:", u["head_sha"], u["commit_date"])
+          print("latest_tag:", u["latest_tag"])
+          print("latest_release_has_apk:", u["latest_release"]["has_android_apk_asset"],
+                u["latest_release"]["apk_assets"])
+          print("build_prerequisites:")
+          for item in u["build_prerequisites"]:
+              print(" -", item)
+          print("NOTE: this job installs NO Android SDK/NDK/CMake; assembleDebug is not executed here.")
+          PY
+
+# ---------------------------------------------------------------------------
+# PLACEHOLDER (disabled on purpose): manual NDK/APK build slot.
+# Do not enable push/pull_request/schedule triggers. Per
+# _spikes/uapmd/spike-plan.md, enable this only behind workflow_dispatch after
+# free-minute budget review and toolchain readiness (NDK 29.0.14206865,
+# CMake 4.1.2, AGP 9.4.1, sibling publishToMavenLocal steps).
+#
+# spike-ndk-build:
+#   name: "(manual only) uapmd assembleDebug spike"
+#   runs-on: ubuntu-24.04
+#   steps:
+#     - name: TODO later: checkout pinned SHA with submodules recursive
+#     - name: TODO later: checkout atsushieno/aap-core and atsushieno/aap-ara refs
+#     - name: TODO later: publish both siblings to mavenLocal
+#     - name: TODO later: cd android && ./gradlew --no-daemon assembleDebug
+#     - name: TODO later: record APK path, byte size, duration, runner minutes
+# ---------------------------------------------------------------------------
