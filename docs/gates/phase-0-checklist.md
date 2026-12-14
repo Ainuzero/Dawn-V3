@@ -32,17 +32,17 @@
 | 0.22 | Issue/PR template | ✅ | `.github/ISSUE_TEMPLATE/bug_report.yml`, `feature_request.md`, `config.yml`; `.github/PULL_REQUEST_TEMPLATE.md` |
 | 0.23 | Kebijakan branch terdokumentasi | ✅ | `CONTRIBUTING.md` bagian "Kebijakan branch dan proteksi `main`" |
 | 0.24 | Kebijakan branch enforced (bila token/platform mendukung) | ✅ | Branch protection `main` aktif: required status check level job Actions `Test + compile debug` (workflow `android-ci`) + `audit` (workflow `dependency-audit`), strict; `allow_force_pushes=false`, `allow_deletions=false`; `enforce_admins=false` (free tier, dicatat jujur). Koreksi nama konteks dicatat setelah run PR: Actions melaporkan check name = nama job, bukan nama file workflow. |
-| 0.25 | Dependency audit lulus | ✅ | Lokal: `scripts/dependency-audit.sh` PASS (13 coordinate tercatat, lima registry non-kosong). CI: run **`49214609716`** success (`dependency-audit.yml`, job `audit`, `workflow_dispatch` pada `phase/0-1-completion` @ `f18103a`); laporan audit diunggah job. |
+| 0.25 | Dependency audit lulus | ✅ | Lokal: `scripts/dependency-audit.sh` PASS (13 coordinate tercatat, lima registry non-kosong). CI: head `f18103a` run **`49214609716`**; head final `1f8ca0f` run **`49214911181`** (keduanya success, `dependency-audit.yml`, job `audit`, `workflow_dispatch`); laporan audit diunggah job. |
 | 0.26 | Git state bersih | ✅ | Working tree bersih sebelum push PR; tidak ada secret ter-commit (scan token pattern); `dist/` dan build output di-gitignore |
 
 ## B. Bukti kunci Gate 0
 
 - Repo: https://github.com/Ainuzero/Dawn-V3 · default `main` · public · push terakhir tercatat via API.
 - Branch protection: `GET/ PUT /repos/Ainuzero/Dawn-V3/branches/main/protection` sukses (HTTP 200).
-- PR #9: https://github.com/Ainuzero/Dawn-V3/pull/9 (head `f18103aadd37ce7826bfcbbf1e26d2e89134fbc8`).
-  Required checks pada head: `android-ci` run **`49214576930`** success (job `Test + compile debug`);
-  `dependency-audit` run **`49214609716`** success (job `audit`); `gemini-review` run `49214580514`
-  success tanpa secret (gated no-op).
+- PR #9: https://github.com/Ainuzero/Dawn-V3/pull/9 (head final `1f8ca0fb21d57cc144ddc6966436b5aea2c5b032`; sebelumnya `f18103a`).
+  Required checks pada head final: `android-ci` run **`49214909932`** success (job `Test + compile debug`);
+  `dependency-audit` run **`49214911181`** success (job `audit`); `gemini-review` run `49214909916`
+  success tanpa secret (gated no-op). Head `f18103a`: `49214576930` / `49214609716` / `49214580514`.
 - Workflow aktif: `android-ci`, `android-debug-apk`, `android-release` (gated keystore),
   `dependency-audit`, `gemini-dispatch`, `gemini-review`, `gemini-issue-task` (gated secret).
 - Registry fail-closed: `scripts/dependency-audit.sh` mengembalikan `exit 1` bila coordinate
