@@ -31,8 +31,8 @@ branch kerja `phase/0-1-completion` · package `com.dawnv3.studio` · `versionNa
 | Threat model: API keys, build secrets, AI agent, keystore, artifact provenance | `docs/architecture/threat-model.md` skenario 1–11 + tabel lokasi aman |
 | GitHub milestone + label + issue acceptance criteria | Milestone **#1** Phase 0, https://github.com/Ainuzero/Dawn-V3/milestone/1; Milestone **#2** Phase 1, https://github.com/Ainuzero/Dawn-V3/milestone/2; label `phase-0`, `phase-1`, `research`, `spike`, `gate-blocker`, `evidence`, `dependencies`; issue acceptance criteria tercantum di bagian 5 |
 | Issue/PR template | `.github/ISSUE_TEMPLATE/*`, `.github/PULL_REQUEST_TEMPLATE.md` |
-| Kebijakan branch terdokumentasi + diper enforced | `CONTRIBUTING.md` bagian "Kebijakan branch"; branch protection `main` aktif: required status checks `android-ci` + `dependency-audit` (strict), `allow_force_pushes=false`, `allow_deletions=false` |
-| Dependency audit lulus | Lokal `scripts/dependency-audit.sh` exit 0 (13 coordinate, 5 registry); CI `dependency-audit.yml` dijalankan pada branch PR (run ID dicatat di bagian 6 bila diisi) |
+| Kebijakan branch terdokumentasi + diper enforced | `CONTRIBUTING.md` bagian "Kebijakan branch"; branch protection `main` aktif: required status check level job Actions — `Test + compile debug` (workflow `android-ci`) dan `audit` (workflow `dependency-audit`) — strict, `allow_force_pushes=false`, `allow_deletions=false`; `enforce_admins=false` (free tier, dicatat jujur) |
+| Dependency audit lulus | Lokal `scripts/dependency-audit.sh` exit 0 (13 coordinate, 5 registry non-kosong). CI: run **`49214609716`** success (workflow `dependency-audit.yml`, job `audit`, `workflow_dispatch` pada `phase/0-1-completion` @ `f18103a`; laporan audit diunggah sebagai artifact job) |
 | Git state bersih / tanpa secret ter-commit | Working tree bersih sebelum PR; pola token/keystore tidak ada di tracked file; `dist/` build output di-gitignore |
 
 ## 3. (b) Phase 1 — pekerjaan otomatis yang selesai
@@ -40,7 +40,9 @@ branch kerja `phase/0-1-completion` · package `com.dawnv3.studio` · `versionNa
 ### 3.1 Fondasi shell Kotlin/Compose (bukti milik kita)
 
 - `android-ci` success: run **`49207630419`** (push `16da106`, 2026-12-14) dan
-  run **`49208104643`** (push `badfdf8`); job `testDebugUnitTest` + `assembleDebug` hijau.
+  run **`49208104643`** (push `badfdf8`); job `Test + compile debug` (`testDebugUnitTest` +
+  `assembleDebug`) hijau. Pada PR #9 head `f18103a` run **`49214576930`** success (event
+  `pull_request`), membuktikan branch dokumentasi ini tidak mematahkan pipeline shell.
 - `android-debug-apk` success: run **`492078366419`**; artifact **`16714344652`**
   `dawn-v3-debug-apk-build1`, ukuran **16.212.505 byte** (~15,5 MiB).
 - APK SHA-256: `c03e0b101d1cad68dfbd0e3529ce37feb8f30ead1e834bec9ffc14abe07fbac6`
@@ -145,8 +147,12 @@ Phase 4 abstraksi renderer sebelum SoundFont legal (ADR-0002).
 | Repo | https://github.com/Ainuzero/Dawn-V3 |
 | Milestone #1 | https://github.com/Ainuzero/Dawn-V3/milestone/1 |
 | Milestone #2 | https://github.com/Ainuzero/Dawn-V3/milestone/2 |
-| Branch protection | `main`: required checks `android-ci`, `dependency-audit` (strict); force-push & deletion disabled |
-| `android-ci` success | run `49207630419` (`16da106`), run `49208104643` (`badfdf8`) |
+| Branch protection | `main`: required check `Test + compile debug` (workflow `android-ci`) + `audit` (workflow `dependency-audit`), strict; force-push & deletion disabled; `enforce_admins=false` (free tier) |
+| `android-ci` success (main) | run `49207630419` (`16da106`), run `49208104643` (`badfdf8`) |
+| PR #9 | https://github.com/Ainuzero/Dawn-V3/pull/9 · head `f18103aadd37ce7826bfcbbf1e26d2e89134fbc8` · branch `phase/0-1-completion` · base `main` (`badfdf8`) |
+| `android-ci` pada PR #9 | run `49214576930` success (`pull_request`, head `f18103a`, job `Test + compile debug`) |
+| `dependency-audit` pada PR #9 | run `49214609716` success (`workflow_dispatch`, head `f18103a`, job `audit`) |
+| `gemini-review` pada PR #9 | run `49214580514` success (gated `GEMINI_API_KEY`; no-op aman tanpa secret) |
 | `android-debug-apk` success | run `49207836641`; artifact `16714344652`; 16.212.505 byte |
 | APK SHA-256 | `c03e0b101d1cad68dfbd0e3529ce37feb8f30ead1e834bec9ffc14abe07fbac6` |
 | Upstream UAPMD CI (pihak ketiga) | `45523451708` success (~28,8 mnt, tag 0.7.0) |
@@ -154,8 +160,7 @@ Phase 4 abstraksi renderer sebelum SoundFont legal (ADR-0002).
 | Gate checklists | `docs/gates/phase-0-checklist.md`, `docs/gates/phase-1-checklist.md` |
 | Issues | #1–#3 milestone #1; #4–#8 milestone #2 — https://github.com/Ainuzero/Dawn-V3/issues |
 | Spike records | `_spikes/uapmd/`, `_spikes/openutau-mobile/`; workflows dispatch-only |
-| PR | (diisi saat PR dibuka: URL + nomor + commit SHA) |
-| Audit CI branch | (diisi saat `dependency-audit.yml` di-dispatch pada branch) |
+| Komit branch `phase/0-1-completion` | `1559908` Phase 0 governance · `8beef56` research pass 2 · `e905f4b` spike isolation · `f18103a` evidence ADR/Gate 1/ledger |
 
 ## 7. Keamanan token dan kebersihan repo
 
