@@ -10,7 +10,7 @@
 
 | Item | Status | Bukti |
 |---|---|---|
-| `android-ci` hijau: `testDebugUnitTest` + `assembleDebug` | ✅ | Run `49207630419` success (push `16da106`); run `49208104643` success (push `badfdf8`) — https://github.com/Ainuzero/Dawn-V3/actions/runs/49207630419 ; PR #9: `f18103a` `49214576930`, `1f8ca0f` `49214909932`, head final `b938056` run `49215109141` (success, `pull_request`) |
+| `android-ci` hijau: `testDebugUnitTest` + `assembleDebug` | ✅ | Run `49207630419` success (push `16da106`); run `49208104643` success (push `badfdf8`) — https://github.com/Ainuzero/Dawn-V3/actions/runs/49207630419 ; PR #9 head final `d2ddf79` run `49215479098` success; pasca-merge main run `49215617718` success |
 | Debug APK artifact dari `android-debug-apk` | ✅ | Run `49207836641` success; artifact `dawn-v3-debug-apk-build1` ID `16714344652`; ukuran `16,212,505` byte (~15.5 MiB); https://github.com/Ainuzero/Dawn-V3/actions/runs/49207836641 |
 | Checksum APK | ✅ | SHA-256 `c03e0b101d1cad68dfbd0e3529ce37feb8f30ead1e834bec9ffc14abe07fbac6` (`dist/Dawn-V3-debug.apk.sha256.txt`; artifact zip di Actions) |
 | Unit test JVM (validator, SMF writer, compiler, repository, generator) | ✅ | Dieksekusi `testDebugUnitTest` pada run CI hijau; lokasi `app/src/test/java/com/dawnv3/studio/**` |

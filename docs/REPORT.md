@@ -150,11 +150,11 @@ Phase 4 abstraksi renderer sebelum SoundFont legal (ADR-0002).
 | Milestone #1 | https://github.com/Ainuzero/Dawn-V3/milestone/1 |
 | Milestone #2 | https://github.com/Ainuzero/Dawn-V3/milestone/2 |
 | Branch protection | `main`: required check `Test + compile debug` (workflow `android-ci`) + `audit` (workflow `dependency-audit`), strict; force-push & deletion disabled; `enforce_admins=false` (free tier) |
-| `android-ci` success (main) | run `49207630419` (`16da106`), run `49208104643` (`badfdf8`) |
-| PR #9 | https://github.com/Ainuzero/Dawn-V3/pull/9 · head `f18103aadd37ce7826bfcbbf1e26d2e89134fbc8` · branch `phase/0-1-completion` · base `main` (`badfdf8`) |
-| `android-ci` pada PR #9 | `f18103a` run `49214576930`; `1f8ca0f` run `49214909932`; head final `b938056` run `49215109141` (success, `pull_request`, job `Test + compile debug`) |
-| `dependency-audit` pada PR #9 | `f18103a` run `49214609716`; `1f8ca0f` run `49214911181`; head final `b938056` run `49215121675` (success, `workflow_dispatch`, job `audit`) |
-| `gemini-review` pada PR #9 | `f18103a` `49214580514`; `1f8ca0f` `49214909916`; `b938056` `49215109093` (success; gated `GEMINI_API_KEY`, no-op aman tanpa secret) |
+| `android-ci` success (main) | run `49207630419` (`16da106`), run `49208104643` (`badfdf8`); pasca-merge run **`49215617718`** (`push` ke `main`, merge commit `d370391`, success) |
+| PR #9 | https://github.com/Ainuzero/Dawn-V3/pull/9 · merged `2026-12-14T04:55:07Z` · merge commit **`d370391925978876b34569f9036dfe898dff038f`** · head final `d2ddf79` · branch `phase/0-1-completion` · base `main` (`badfdf8`) |
+| `android-ci` pada PR #9 | `f18103a` `49214576930`; `1f8ca0f` `49214909932`; `b938056` `49215109141`; head final `d2ddf79` run **`49215479098`** (success, `pull_request`, job `Test + compile debug`) |
+| `dependency-audit` pada PR #9 | `f18103a` `49214609716`; `1f8ca0f` `49214911181`; `b938056` `49215121675` (semula `workflow_dispatch`); head final `d2ddf79` run **`49215479077`** (success, `pull_request`; workflow kini juga terpicu PR agar check muncul di rollup proteksi) |
+| `gemini-review` pada PR #9 | `f18103a` `49214580514`; `1f8ca0f` `49214909916`; `b938056` `49215109093`; `d2ddf79` `49215479047` (success; gated `GEMINI_API_KEY`, no-op aman tanpa secret) |
 | `android-debug-apk` success | run `49207836641`; artifact `16714344652`; 16.212.505 byte |
 | APK SHA-256 | `c03e0b101d1cad68dfbd0e3529ce37feb8f30ead1e834bec9ffc14abe07fbac6` |
 | Upstream UAPMD CI (pihak ketiga) | `45523451708` success (~28,8 mnt, tag 0.7.0) |
@@ -162,7 +162,7 @@ Phase 4 abstraksi renderer sebelum SoundFont legal (ADR-0002).
 | Gate checklists | `docs/gates/phase-0-checklist.md`, `docs/gates/phase-1-checklist.md` |
 | Issues | #1–#3 milestone #1; #4–#8 milestone #2 — https://github.com/Ainuzero/Dawn-V3/issues |
 | Spike records | `_spikes/uapmd/`, `_spikes/openutau-mobile/`; workflows dispatch-only |
-| Komit branch `phase/0-1-completion` | `1559908` Phase 0 governance · `8beef56` research pass 2 · `e905f4b` spike isolation · `f18103a` evidence ADR/Gate 1/ledger · `1f8ca0f` ledger PR runs · `b938056` head ledger (urutan lama→baru) |
+| Komit branch `phase/0-1-completion` | `1559908` Phase 0 governance · `8beef56` research pass 2 · `e905f4b` spike isolation · `f18103a` evidence ADR/Gate 1/ledger · `1f8ca0f` ledger PR runs · `b938056` head ledger · `0393efb` ledger final runs · `d2ddf79` audit trigger PR (urutan lama→baru) · merge `d370391` di `main` |
 
 ## 7. Keamanan token dan kebersihan repo
 

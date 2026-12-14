@@ -1,6 +1,8 @@
 name: dependency-audit
 
 # Inventaris dependency + fail closed bila dependensi tidak tercatat lisensinya.
+# `pull_request` wajib agar check `audit` muncul di status rollup PR dan memenuhi
+# branch protection `main`; `workflow_dispatch` tetap untuk menjalankan ulang manual.
 on:
   workflow_dispatch:
   pull_request:

@@ -13,8 +13,9 @@ dan `DAWN_V1_MASTER_PROMPT.txt`). Nama teknis boleh bahasa Inggris; dokumentasi 
 > dan 11 kandidat lain; spike UAPMD/OpenUtau Mobile terisolasi (`_spikes/`, workflow dispatch-only).
 > APK belum diuji sentuh di Infinix GT 30 Pro, dan belum ada pemutaran audio/render vokal yang
 > terbukti. Jangan mengklaim fitur audio/synth/vokal sebelum ada bukti uji perangkat.
-> PR #9 https://github.com/Ainuzero/Dawn-V3/pull/9 (head final `b938056`): `android-ci`
-> `49215109141` success, `dependency-audit` `49215121675` success.
+> PR #9 https://github.com/Ainuzero/Dawn-V3/pull/9 **merged** (merge commit `d370391`);
+> head final `d2ddf79`: `android-ci` `49215479098`, `dependency-audit` `49215479077` success;
+> pasca-merge `android-ci` `49215617718` success di `main`.
 > Detail: `docs/gates/phase-0-checklist.md`, `docs/gates/phase-1-checklist.md`.
 
 ## Prinsip produk
