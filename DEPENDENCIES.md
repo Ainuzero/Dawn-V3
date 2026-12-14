@@ -15,7 +15,7 @@ menolak build bila baris dependency di `app/build.gradle.kts` tidak tercatat di 
 | androidx.compose:compose-bom | 2024.06.00 | Apache-2.0 | Versi UI | Google Maven | used |
 | androidx.compose.ui:ui / ui-graphics / ui-tooling-preview | BOM | Apache-2.0 | UI toolkit | Google Maven | used |
 | androidx.compose.material3:material3 | BOM | Apache-2.0 | Material3 | Google Maven | used |
-| androidx.compose.material:material-icons-outlined | BOM | Apache-2.0 | Ikon navigasi | Google Maven | used |
+| androidx.compose.material:material-icons-outlined | 1.6.8 | Apache-2.0 | Ikon navigasi (tidak dikelola BOM, versi eksplisit) | Google Maven | used |
 | androidx.navigation:navigation-compose | 2.7.7 | Apache-2.0 | Navigasi | Google Maven | used |
 | androidx.lifecycle:lifecycle-viewmodel-compose | 2.8.2 | Apache-2.0 | ViewModel | Google Maven | used |
 | org.jetbrains.kotlinx:kotlinx-serialization-json | 1.6.3 | Apache-2.0 | Model JSON | Maven Central | used |
