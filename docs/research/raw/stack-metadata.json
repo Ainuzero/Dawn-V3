@@ -1,0 +1,747 @@
+[
+  {
+    "recheck_date": "2026-12-14",
+    "recheck_pass": 2,
+    "full_name": "openutau/OpenUtau",
+    "html_url": "https://github.com/openutau/OpenUtau",
+    "default_branch": "master",
+    "head_sha": "5177f468ae50e19205981de7fd11a84cbb718eec",
+    "commit_date": "2026-12-13T23:57:02Z",
+    "commit_author_date": "2026-12-13T23:57:02Z",
+    "commit_message": "Use the selected built-in wavtool in ClassicRenderer.RenderInternal",
+    "license": {
+      "spdx_id": "MIT",
+      "api_key": "mit",
+      "verified_file": "LICENSE.txt (MIT)"
+    },
+    "archived": false,
+    "pushed_at": "2026-12-14T00:03:59Z",
+    "updated_at": "2026-12-14T03:17:03Z",
+    "latest_tag": {
+      "name": "build/0.1.539",
+      "sha": "69d7ecd4305d3524d2a5a0c0571fdfc8d42190a0",
+      "annotated": false
+    },
+    "latest_tags_top5": [
+      {
+        "name": "build/0.1.539",
+        "sha": "69d7ecd4305d3524d2a5a0c0571fdfc8d42190a0",
+        "annotated": false
+      },
+      {
+        "name": "build/0.1.532",
+        "sha": "41f198b0a80e9bb0380b6c31132c28e8604f66ca",
+        "annotated": false
+      },
+      {
+        "name": "build/0.1.531",
+        "sha": "75d26210366393d023b4a0773f8b41e3fdcf9283",
+        "annotated": false
+      },
+      {
+        "name": "build/0.1.530",
+        "sha": "c67bcb778e8ab0e9e71fef5c719c7d04d2f8172d",
+        "annotated": false
+      },
+      {
+        "name": "build/0.1.529",
+        "sha": "9b44e92145b1e35b49765db432246d256dccc30a",
+        "annotated": false
+      }
+    ],
+    "latest_release": {
+      "tag_name": "0.1.576",
+      "published_at": "2026-10-20T05:11:50Z",
+      "target_commitish": "master"
+    },
+    "area": "vocal-reference-desktop",
+    "feasibility_android_dawn": "C# .NET desktop (Win/macOS/Linux); bukan port Android; hanya referensi arsitektur/format USTX, phonemizer, singer system.",
+    "decision": "Riset referensi arsitektur; bukan dependency runtime Android.",
+    "sources": [
+      "https://api.github.com/repos/openutau/OpenUtau",
+      "https://api.github.com/repos/openutau/OpenUtau/commits/master",
+      "https://api.github.com/repos/openutau/OpenUtau/tags?per_page=100",
+      "https://api.github.com/repos/openutau/OpenUtau/contents",
+      "https://api.github.com/repos/openutau/OpenUtau/releases/latest"
+    ]
+  },
+  {
+    "recheck_date": "2026-12-14",
+    "recheck_pass": 2,
+    "full_name": "openvpi/DiffSinger",
+    "html_url": "https://github.com/openvpi/DiffSinger",
+    "default_branch": "main",
+    "head_sha": "17d8140b04baf8ad0cff8338bb59d3c6325e3ead",
+    "commit_date": "2026-11-19T04:54:49Z",
+    "commit_author_date": "2026-11-19T04:54:49Z",
+    "commit_message": "fix: align comments and docstrings with the code implementation (#359)",
+    "license": {
+      "spdx_id": "Apache-2.0",
+      "api_key": "apache-2.0",
+      "verified_file": "LICENSE (Apache-2.0, kode)"
+    },
+    "archived": false,
+    "pushed_at": "2026-11-19T04:54:49Z",
+    "updated_at": "2026-12-13T16:20:16Z",
+    "latest_tag": {
+      "name": "v2.5.1",
+      "sha": "323a5693245b827caba0ab1a7371fe5ca885b061",
+      "annotated": false
+    },
+    "latest_tags_top5": [
+      {
+        "name": "v2.5.1",
+        "sha": "323a5693245b827caba0ab1a7371fe5ca885b061",
+        "annotated": false
+      },
+      {
+        "name": "v2.5.0",
+        "sha": "19a527bbfa64057eab4b3010323f24d32ef7eaae",
+        "annotated": false
+      },
+      {
+        "name": "v2.4.0",
+        "sha": "b9e69703dff200101a29fae707bf0288ef7165fa",
+        "annotated": false
+      },
+      {
+        "name": "v2.3.0",
+        "sha": "f9580010f8686f0742ffe569e5d6ce0d1fcbe202",
+        "annotated": false
+      },
+      {
+        "name": "v2.2.1",
+        "sha": "c2b8e75b6dd7b0b0f68c79171f3eaf6ba78fb4b8",
+        "annotated": false
+      }
+    ],
+    "latest_release": {
+      "tag_name": "v2.5.1",
+      "published_at": "2026-01-08T09:03:01Z",
+      "target_commitish": "main"
+    },
+    "area": "ai-engine-svs",
+    "feasibility_android_dawn": "Python/PyTorch SVS; bobot/voicebank berat untuk HP; tidak ada bobot di repo; cocok untuk render asinkron/cloud, bukan on-device realtime MVP.",
+    "decision": "Abstraksi render async/cloud; jangan bundle bobot; audit tiap voicebank (ADR-0004); README larang cloning suara tanpa izin.",
+    "sources": [
+      "https://api.github.com/repos/openvpi/DiffSinger",
+      "https://api.github.com/repos/openvpi/DiffSinger/commits/main",
+      "https://api.github.com/repos/openvpi/DiffSinger/tags?per_page=100",
+      "https://api.github.com/repos/openvpi/DiffSinger/contents",
+      "https://api.github.com/repos/openvpi/DiffSinger/releases/latest"
+    ]
+  },
+  {
+    "recheck_date": "2026-12-14",
+    "recheck_pass": 2,
+    "full_name": "google/oboe",
+    "html_url": "https://github.com/google/oboe",
+    "default_branch": "main",
+    "head_sha": "e1ec366ce03864d4b2bbe67e2f499035c8dc4e0b",
+    "commit_date": "2026-12-11T00:53:18Z",
+    "commit_author_date": "2026-12-11T00:53:18Z",
+    "commit_message": "Update OboeTester to v2.8.20",
+    "license": {
+      "spdx_id": "Apache-2.0",
+      "api_key": "apache-2.0",
+      "verified_file": "LICENSE (Apache-2.0); MODULE_LICENSE_APACHE2"
+    },
+    "archived": false,
+    "pushed_at": "2026-12-11T00:53:19Z",
+    "updated_at": "2026-12-12T00:15:24Z",
+    "latest_tag": {
+      "name": "1.11.2",
+      "sha": "a36d098e379bf09ed1d36611da76706a1e6dc43c",
+      "annotated": false
+    },
+    "latest_tags_top5": [
+      {
+        "name": "1.11.2",
+        "sha": "a36d098e379bf09ed1d36611da76706a1e6dc43c",
+        "annotated": false
+      },
+      {
+        "name": "1.11.0",
+        "sha": "b115f47593969fd67a21e9f63640ffef749b5067",
+        "annotated": false
+      },
+      {
+        "name": "1.10.0",
+        "sha": "a81bb9f87d4105b84b682685d3bfbb5beca371d1",
+        "annotated": false
+      },
+      {
+        "name": "1.9.3",
+        "sha": "b15f5e39c01a7ada306d959e5129620b145fb8b4",
+        "annotated": false
+      },
+      {
+        "name": "1.9.0",
+        "sha": "03242e9ef9495e418e6ae83954d239dc9193ec5c",
+        "annotated": false
+      }
+    ],
+    "latest_release": {
+      "tag_name": "1.11.2",
+      "published_at": "2026-11-23T21:17:04Z",
+      "target_commitish": "a36d098e379bf09ed1d36611da76706a1e6dc43c"
+    },
+    "area": "audio-io-native",
+    "feasibility_android_dawn": "Library C++ Android low-latency (API 16+; OpenSL ES/AAudio); prefab Android library; siap dipakai bila jalur audio native diaktifkan (Phase 4).",
+    "decision": "Opsional native; jangan gabung dua callback engine dalam satu proses (ADR-0002).",
+    "sources": [
+      "https://api.github.com/repos/google/oboe",
+      "https://api.github.com/repos/google/oboe/commits/main",
+      "https://api.github.com/repos/google/oboe/tags?per_page=100",
+      "https://api.github.com/repos/google/oboe/contents",
+      "https://api.github.com/repos/google/oboe/releases/latest"
+    ]
+  },
+  {
+    "recheck_date": "2026-12-14",
+    "recheck_pass": 2,
+    "full_name": "FluidSynth/fluidsynth",
+    "html_url": "https://github.com/FluidSynth/fluidsynth",
+    "default_branch": "master",
+    "head_sha": "c18957085f37a3213fb31f4a6a38c5174259df37",
+    "commit_date": "2026-12-13T09:55:20Z",
+    "commit_author_date": "2026-12-13T09:55:20Z",
+    "commit_message": "Update changelog for 2.6.4",
+    "license": {
+      "spdx_id": "LGPL-2.1",
+      "api_key": "lgpl-2.1",
+      "verified_file": "LICENSE (LGPL-2.1)"
+    },
+    "archived": false,
+    "pushed_at": "2026-12-13T09:55:30Z",
+    "updated_at": "2026-12-14T01:00:47Z",
+    "latest_tag": {
+      "name": "v2.6.4",
+      "sha": "38a823746e55b19aa703efaecd5933e214bc2d6f",
+      "annotated": false
+    },
+    "latest_tags_top5": [
+      {
+        "name": "v2.6.4",
+        "sha": "38a823746e55b19aa703efaecd5933e214bc2d6f",
+        "annotated": false
+      },
+      {
+        "name": "v2.6.3",
+        "sha": "cd8b576ae6d33b805378356e5b33ec9f9c5b2e1b",
+        "annotated": false
+      },
+      {
+        "name": "v2.6.2",
+        "sha": "c3b244ddfd094489a5490beee013c621a504adf2",
+        "annotated": false
+      },
+      {
+        "name": "v2.6.1",
+        "sha": "71e85b2ca6bf48641ba7e2261d8f2640ae473773",
+        "annotated": false
+      },
+      {
+        "name": "v2.6.0",
+        "sha": "e0b9a9ddc5fd30d0745fca4dbb74369455030eb7",
+        "annotated": false
+      }
+    ],
+    "latest_release": {
+      "tag_name": "v2.6.4",
+      "published_at": "2026-12-13T09:54:25Z",
+      "target_commitish": "master"
+    },
+    "area": "synth-soundfont",
+    "feasibility_android_dawn": "C SoundFont2 synth; Android build via NDK CMake toolchain + vcpkg; driver Oboe/OpenSLES; paket libfluidsynth.so + libfluidsynth-assetloader.so; kompleks untuk free-tier CI sampai Phase 4.",
+    "decision": "Defer sampai proof-of-build (Phase 4); dynamic linking / relinkable library wajib; hindari opsi dependency GPL; audit flag build (ADR-0002).",
+    "special_notes": {
+      "build_requirements": {
+        "ndk_version": "27.3.13750724 (workflow android.yml NDK_VERSION; dok wiki BuildingForAndroid menyebut versi sama)",
+        "android_api_min": 24,
+        "vcpkg_version": "2026.10.16 (workflow VCPKG_VERSION; wiki tag vcpkg 2026.10.16)",
+        "vcpkg_deps": [
+          "oboe",
+          "libsndfile (FLAC, Ogg, Vorbis, Opus)"
+        ],
+        "build_script": ".github/scripts/android-build.sh: build-dependencies -> build-and-install -> package",
+        "abi_focus": "arm64-v8a lebih dulu; ABI lain (armeabi-v7a, x86, x86_64) menyusul",
+        "extra": "libc++_shared.so tidak dipaketkan; disediakan oleh app dari NDK; step package cek 16 KB ELF page alignment (Android 15+); prebuilt archive tersedia di Releases/CI artifacts",
+        "lgpl_obligation": "LGPL-2.1: static-link library ke app tertutup = pelanggaran; wajib dynamic linking / relinkable .so + notice; dependency opsional GPL akan mengubah fluidsynth dan app menjadi GPL (dihindari)."
+      },
+      "doc_urls": [
+        "https://github.com/FluidSynth/fluidsynth/blob/master/doc/android/README.md",
+        "https://github.com/FluidSynth/fluidsynth/blob/master/.github/workflows/android.yml",
+        "https://github.com/FluidSynth/fluidsynth/blob/master/.github/scripts/android-build.sh"
+      ]
+    },
+    "sources": [
+      "https://api.github.com/repos/FluidSynth/fluidsynth",
+      "https://api.github.com/repos/FluidSynth/fluidsynth/commits/master",
+      "https://api.github.com/repos/FluidSynth/fluidsynth/tags?per_page=100",
+      "https://api.github.com/repos/FluidSynth/fluidsynth/contents",
+      "https://api.github.com/repos/FluidSynth/fluidsynth/releases/latest"
+    ]
+  },
+  {
+    "recheck_date": "2026-12-14",
+    "recheck_pass": 2,
+    "full_name": "mackron/miniaudio",
+    "html_url": "https://github.com/mackron/miniaudio",
+    "default_branch": "master",
+    "head_sha": "877ea4a7c2601c7b0f2a44e83dfac42e6470fea6",
+    "commit_date": "2026-10-31T03:40:09Z",
+    "commit_author_date": "2026-10-31T03:40:09Z",
+    "commit_message": "Version 0.11.26",
+    "license": {
+      "spdx_id": "NOASSERTION",
+      "api_key": "other",
+      "verified_file": "LICENSE: ALTERNATIVE 1 Unlicense (public domain); ALTERNATIVE 2 MIT No Attribution (MIT-0); pilih salah satu; bukan MIT standar"
+    },
+    "archived": false,
+    "pushed_at": "2026-11-24T22:58:59Z",
+    "updated_at": "2026-12-14T02:36:45Z",
+    "latest_tag": {
+      "name": "0.11.26",
+      "sha": "877ea4a7c2601c7b0f2a44e83dfac42e6470fea6",
+      "annotated": false
+    },
+    "latest_tags_top5": [
+      {
+        "name": "0.11.26",
+        "sha": "877ea4a7c2601c7b0f2a44e83dfac42e6470fea6",
+        "annotated": false
+      },
+      {
+        "name": "0.11.25",
+        "sha": "9634bedb5b5a2ca38c1ee7108a9358a4e233f14d",
+        "annotated": false
+      },
+      {
+        "name": "0.11.24",
+        "sha": "347321b27c58d42567e905c715de60ad43a6cb8e",
+        "annotated": false
+      },
+      {
+        "name": "0.11.23",
+        "sha": "f40cf03f80cdb7e741d43e53b7e706e8c1394bcf",
+        "annotated": false
+      },
+      {
+        "name": "0.11.22",
+        "sha": "350784a9467a79d0fa65802132668e5afbcf3777",
+        "annotated": true
+      }
+    ],
+    "latest_release": {
+      "tag_name": "0.11.26",
+      "published_at": "2026-10-31T03:43:51Z",
+      "target_commitish": "master"
+    },
+    "area": "audio-io-lightweight",
+    "feasibility_android_dawn": "Single-header C, tanpa dependency eksternal; playback/capture + mixing + decode WAV/FLAC/MP3; mobile termasuk Android; bukan synth/sequencer.",
+    "decision": "Cadangan evaluasi ringan bila Oboe berlebihan; bukan fondasi DAW/sequencer.",
+    "special_notes": {
+      "api_spdx_id": "NOASSERTION (GitHub tidak memetakan dual-license non-standar)",
+      "actual_license": "Unlicense ATAU MIT-0 (MIT No Attribution, copyright 2025 David Reid); MIT-0 tanpa syarat notice"
+    },
+    "sources": [
+      "https://api.github.com/repos/mackron/miniaudio",
+      "https://api.github.com/repos/mackron/miniaudio/commits/master",
+      "https://api.github.com/repos/mackron/miniaudio/tags?per_page=100",
+      "https://api.github.com/repos/mackron/miniaudio/contents",
+      "https://api.github.com/repos/mackron/miniaudio/releases/latest"
+    ]
+  },
+  {
+    "recheck_date": "2026-12-14",
+    "recheck_pass": 2,
+    "full_name": "facebookresearch/audiocraft",
+    "html_url": "https://github.com/facebookresearch/audiocraft",
+    "default_branch": "main",
+    "head_sha": "896ec7c47f5e5d1e5aa1e4b260c4405328bf009d",
+    "commit_date": "2025-03-13T16:01:11Z",
+    "commit_author_date": "2025-03-13T16:01:11Z",
+    "commit_message": "bigfix, inference loading checkpoints use local path (#539)",
+    "license": {
+      "spdx_id": "MIT",
+      "api_key": "mit",
+      "verified_file": "LICENSE (MIT, kode); LICENSE_weights (CC-BY-NC-4.0, bobot)"
+    },
+    "archived": false,
+    "pushed_at": "2026-03-03T21:50:32Z",
+    "updated_at": "2026-12-13T22:18:13Z",
+    "latest_tag": {
+      "name": "v1.3.0",
+      "sha": "72cb16f9fb239e9cf03f7bd997198c7d7a67a01c",
+      "annotated": false
+    },
+    "latest_tags_top5": [
+      {
+        "name": "v1.3.0",
+        "sha": "72cb16f9fb239e9cf03f7bd997198c7d7a67a01c",
+        "annotated": false
+      },
+      {
+        "name": "v1.2.0",
+        "sha": "80540a15cb92f2c7d44b353ec90e24134eebfaf0",
+        "annotated": false
+      },
+      {
+        "name": "v1.1.0",
+        "sha": "aa4e633668f4a4efc95de71bfc6ec777405cd380",
+        "annotated": false
+      },
+      {
+        "name": "v1.0.0",
+        "sha": "a2b96756956846e194c9255d0cdadc2b47c93f1b",
+        "annotated": false
+      },
+      {
+        "name": "v0.0.2",
+        "sha": "207888c76af1ed8ccbae0939b59ace6e69b14803",
+        "annotated": false
+      }
+    ],
+    "latest_release": null,
+    "area": "ai-generative-audio",
+    "feasibility_android_dawn": "Library riset PyTorch (MusicGen/AudioGen/EnCodec/MAGNeT/JASCO); Python berat; bukan MIDI-first dan tidak cocok runtime HP; inference butuh GPU/CPU berat.",
+    "decision": "Tidak dipakai sebagai dependency runtime; bobot non-komersial tidak di-bundle; bukan sumber MIDI (ADR-0003).",
+    "special_notes": {
+      "weights_license": {
+        "file": "LICENSE_weights",
+        "spdx_id": "CC-BY-NC-4.0",
+        "verified": true,
+        "verified_text_head": "Attribution-NonCommercial 4.0 International",
+        "decision": "do_not_bundle: bobot tidak dimasukkan APK/aset wajib; non-komersial"
+      },
+      "code_license": "MIT (LICENSE)"
+    },
+    "sources": [
+      "https://api.github.com/repos/facebookresearch/audiocraft",
+      "https://api.github.com/repos/facebookresearch/audiocraft/commits/main",
+      "https://api.github.com/repos/facebookresearch/audiocraft/tags?per_page=100",
+      "https://api.github.com/repos/facebookresearch/audiocraft/contents",
+      "https://api.github.com/repos/facebookresearch/audiocraft/releases/latest"
+    ]
+  },
+  {
+    "recheck_date": "2026-12-14",
+    "recheck_pass": 2,
+    "full_name": "magenta/magenta",
+    "html_url": "https://github.com/magenta/magenta",
+    "default_branch": "main",
+    "head_sha": "c15687ebd1c1cc12658cd468c737d3c24c02b918",
+    "commit_date": "2026-01-06T01:17:53Z",
+    "commit_author_date": "2026-01-06T01:17:53Z",
+    "commit_message": "Update status to indicate repository is archived",
+    "license": {
+      "spdx_id": "Apache-2.0",
+      "api_key": "apache-2.0",
+      "verified_file": "LICENSE (Apache-2.0, kode)"
+    },
+    "archived": true,
+    "pushed_at": "2026-01-06T01:17:54Z",
+    "updated_at": "2026-12-12T16:49:36Z",
+    "latest_tag": {
+      "name": "v2.1.4",
+      "sha": "82ef836f73634c7967e86d12185e1d70c2f827e7",
+      "annotated": false
+    },
+    "latest_tags_top5": [
+      {
+        "name": "v2.1.4",
+        "sha": "82ef836f73634c7967e86d12185e1d70c2f827e7",
+        "annotated": false
+      },
+      {
+        "name": "v2.1.2",
+        "sha": "4b6c50d9b568e353ccd312560850a90e36b45c7e",
+        "annotated": false
+      },
+      {
+        "name": "v2.1.1",
+        "sha": "d907ecea51e3540ff96ac7398e34ff0ce3bd4163",
+        "annotated": false
+      },
+      {
+        "name": "v1.3.2",
+        "sha": "c007ca3d0d9e3dd1c20f5ed75f1ef3adcf7e21a8",
+        "annotated": false
+      },
+      {
+        "name": "v1.3.0",
+        "sha": "1568965d3111e481585cb720970165445f3bba97",
+        "annotated": false
+      }
+    ],
+    "latest_release": {
+      "tag_name": "v2.1.4",
+      "published_at": "2022-08-01T18:18:44Z",
+      "target_commitish": "main"
+    },
+    "area": "ai-research-archived",
+    "feasibility_android_dawn": "Repo riset Python (Magenta.js/TensorFlow music tools); ARCHIVED read-only sejak 2026-01-06; tidak ada perawatan aktif; tidak ada kelayakan Android langsung.",
+    "decision": "Bukan dependency wajib; referensi riset historis saja.",
+    "special_notes": {
+      "archived_confirmed": true,
+      "archived_commit_message": "Update status to indicate repository is archived"
+    },
+    "sources": [
+      "https://api.github.com/repos/magenta/magenta",
+      "https://api.github.com/repos/magenta/magenta/commits/main",
+      "https://api.github.com/repos/magenta/magenta/tags?per_page=100",
+      "https://api.github.com/repos/magenta/magenta/contents",
+      "https://api.github.com/repos/magenta/magenta/releases/latest"
+    ]
+  },
+  {
+    "recheck_date": "2026-12-14",
+    "recheck_pass": 2,
+    "full_name": "mido/mido",
+    "html_url": "https://github.com/mido/mido",
+    "default_branch": "main",
+    "head_sha": "d261ee41db32717fb73dfaa14162159fb6529ef5",
+    "commit_date": "2026-11-09T17:10:01Z",
+    "commit_author_date": "2026-11-09T17:10:01Z",
+    "commit_message": "Merge pull request #674 from rahul05ranjan/fix/midifile-invalid-type-error-message",
+    "license": {
+      "spdx_id": "MIT",
+      "api_key": "mit",
+      "verified_file": "LICENSE (MIT); direktori LICENSES/"
+    },
+    "archived": false,
+    "pushed_at": "2026-11-09T17:10:37Z",
+    "updated_at": "2026-12-13T08:15:49Z",
+    "latest_tag": {
+      "name": "1.3.3",
+      "sha": "7313549206d95ab8e14d24f91b502fac0264a8e2",
+      "annotated": true
+    },
+    "latest_tags_top5": [
+      {
+        "name": "1.3.3",
+        "sha": "7313549206d95ab8e14d24f91b502fac0264a8e2",
+        "annotated": true
+      },
+      {
+        "name": "1.3.2",
+        "sha": "7bc7432d8e6024d800394ad7f1a66d8ffb879abe",
+        "annotated": true
+      },
+      {
+        "name": "1.3.1",
+        "sha": "4bc4c4b7616be83f8347d0eaa1aedee466d953b9",
+        "annotated": true
+      },
+      {
+        "name": "1.3.0",
+        "sha": "30accad5fd8791732e81f39332b59f13daf2f7a6",
+        "annotated": false
+      },
+      {
+        "name": "1.3.0rc1",
+        "sha": "de3ce9cd889f4f62a653f75a28776b2297ed9f68",
+        "annotated": false
+      }
+    ],
+    "latest_release": {
+      "tag_name": "1.3.3",
+      "published_at": "2024-10-25T15:10:51Z",
+      "target_commitish": "main"
+    },
+    "area": "midi-tooling-python",
+    "feasibility_android_dawn": "Python MIDI Objects (SMF read/write, ports); tooling/skrip CI dan test backend; bukan engine real-time Android (tidak ada runtime JVM/NDK).",
+    "decision": "Opsional tooling test/CI Python; bukan dependency runtime HP.",
+    "special_notes": {
+      "pypi_latest_version": "1.3.3",
+      "pypi_release_date": "2024-10-25T15:05:20Z",
+      "tag": "1.3.3 (annotated)"
+    },
+    "sources": [
+      "https://api.github.com/repos/mido/mido",
+      "https://api.github.com/repos/mido/mido/commits/main",
+      "https://api.github.com/repos/mido/mido/tags?per_page=100",
+      "https://api.github.com/repos/mido/mido/contents",
+      "https://api.github.com/repos/mido/mido/releases/latest"
+    ]
+  },
+  {
+    "recheck_date": "2026-12-14",
+    "recheck_pass": 2,
+    "full_name": "mrbumpy409/GeneralUser-GS",
+    "html_url": "https://github.com/mrbumpy409/GeneralUser-GS",
+    "default_branch": "main",
+    "head_sha": "684543d5e5efaef08d02be50dcda8d552478fa60",
+    "commit_date": "2026-02-23T15:44:03Z",
+    "commit_author_date": "2026-02-23T15:44:03Z",
+    "commit_message": "update documentation to r6",
+    "license": {
+      "spdx_id": null,
+      "api_key": null,
+      "verified_file": "TIDAK ADA file LICENSE/COPYING di root (contents API: GeneralUser-GS.sf2, README.md, demo MIDIs/, documentation/, support/)"
+    },
+    "archived": false,
+    "pushed_at": "2026-02-23T15:44:05Z",
+    "updated_at": "2026-12-10T12:44:08Z",
+    "latest_tag": null,
+    "latest_tags_top5": [],
+    "latest_release": null,
+    "area": "asset-soundfont",
+    "feasibility_android_dawn": "Aset .sf2 GM/GS (261 preset, 13 drum kit, ~30.7 MB); bukan kode; distribusi sampel tidak jelas dan tidak ada file lisensi; tidak layak dibundel.",
+    "decision": "Jangan bundle; hanya titik awal riset format; aset wajib manifest lisensi (ASSET_LICENSES.md).",
+    "special_notes": {
+      "license_file_present": false,
+      "api_spdx_id": null,
+      "default_interpretation": "Tanpa lisensi eksplisit = all rights reserved; dilarang reuse/bundle tanpa izin tertulis.",
+      "root_files": [
+        "GeneralUser-GS.sf2",
+        "README.md",
+        "demo MIDIs",
+        "documentation",
+        "support"
+      ]
+    },
+    "sources": [
+      "https://api.github.com/repos/mrbumpy409/GeneralUser-GS",
+      "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/commits/main",
+      "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/tags?per_page=100",
+      "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/contents",
+      "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/releases/latest"
+    ]
+  },
+  {
+    "recheck_date": "2026-12-14",
+    "recheck_pass": 2,
+    "full_name": "Meowchestra/SoundFonts",
+    "html_url": "https://github.com/Meowchestra/SoundFonts",
+    "default_branch": "main",
+    "head_sha": "112717949aa21c2efffb77a65c5ba34c38b00338",
+    "commit_date": "2026-02-04T19:37:08Z",
+    "commit_author_date": "2026-02-04T19:37:08Z",
+    "commit_message": "Update MS Basic to v2.0.0",
+    "license": {
+      "spdx_id": "NOASSERTION",
+      "api_key": "other",
+      "verified_file": "LICENSE (prose: klaim MIT 'as described in COPYING', tetapi file COPYING tidak ada; GitHub API NOASSERTION; memuat ulang FluidR3 README Frank Wen + kredit Ethan Winer/Michael Schorsch tanpa syarat jelas)"
+    },
+    "archived": false,
+    "pushed_at": "2026-04-01T08:54:34Z",
+    "updated_at": "2026-09-13T02:14:59Z",
+    "latest_tag": {
+      "name": "v2.0.0",
+      "sha": "112717949aa21c2efffb77a65c5ba34c38b00338",
+      "annotated": false
+    },
+    "latest_tags_top5": [
+      {
+        "name": "v2.0.0",
+        "sha": "112717949aa21c2efffb77a65c5ba34c38b00338",
+        "annotated": false
+      },
+      {
+        "name": "Other",
+        "sha": "112717949aa21c2efffb77a65c5ba34c38b00338",
+        "annotated": false
+      }
+    ],
+    "latest_release": {
+      "tag_name": "v2.0.0",
+      "published_at": "2026-03-24T23:28:43Z",
+      "target_commitish": "main"
+    },
+    "area": "asset-soundfont",
+    "feasibility_android_dawn": "Aset MS Basic .sf2/.sf3 berbasis FluidR3/MuseScore_General; butuh sampler SoundFont 2.01 yang robust; ratusan sampel dengan sumber beragam; belum layak bundle.",
+    "decision": "Jangan bundle sebelum audit provenance per-sampel; lebih baik unduh in-app saat dibutuhkan.",
+    "special_notes": {
+      "api_spdx_id": "NOASSERTION",
+      "sample_sources_csv_rows": 227,
+      "samples_dir_entries": 1000,
+      "instruments_dir_entries": 204,
+      "no_copying_file_confirmed": true,
+      "decision": "do_not_bundle_before_provenance_audit: audit Sample_Sources.csv per baris (kredit, lisensi, sumber) sebelum paket apa pun; sebagian sampel klaim Public Domain (AKAI) tetapi sebagian besar warisan FluidR3/kontribusi pihak ketiga."
+    },
+    "sources": [
+      "https://api.github.com/repos/Meowchestra/SoundFonts",
+      "https://api.github.com/repos/Meowchestra/SoundFonts/commits/main",
+      "https://api.github.com/repos/Meowchestra/SoundFonts/tags?per_page=100",
+      "https://api.github.com/repos/Meowchestra/SoundFonts/contents",
+      "https://api.github.com/repos/Meowchestra/SoundFonts/releases/latest"
+    ]
+  },
+  {
+    "recheck_date": "2026-12-14",
+    "recheck_pass": 2,
+    "full_name": "google-github-actions/run-gemini-cli",
+    "html_url": "https://github.com/google-github-actions/run-gemini-cli",
+    "default_branch": "main",
+    "head_sha": "07d4f8d2ee4a891b5e2541e0ea2c78536ed7147d",
+    "commit_date": "2026-11-29T23:22:10Z",
+    "commit_author_date": "2026-11-29T23:22:10Z",
+    "commit_message": "fix: install extensions with non-interactive consent (#542)",
+    "license": {
+      "spdx_id": "Apache-2.0",
+      "api_key": "apache-2.0",
+      "verified_file": "LICENSE (Apache-2.0)"
+    },
+    "archived": false,
+    "pushed_at": "2026-11-29T23:22:13Z",
+    "updated_at": "2026-12-13T11:38:08Z",
+    "latest_tag": {
+      "name": "v0.1.22",
+      "sha": "f77273f4c914e4bf38440cf36a0369cb64a37489",
+      "annotated": false
+    },
+    "latest_tags_top5": [
+      {
+        "name": "v0.1.22",
+        "sha": "f77273f4c914e4bf38440cf36a0369cb64a37489",
+        "annotated": false
+      },
+      {
+        "name": "v0.1.21",
+        "sha": "9dbec29a20fab3f35017a40ad0eb798a257d4d51",
+        "annotated": false
+      },
+      {
+        "name": "v0.1.20",
+        "sha": "b7c22b00bd5a02e52eec973dc4b3bd391eb31512",
+        "annotated": false
+      },
+      {
+        "name": "v0.1.19",
+        "sha": "5a3b23c898e09c9a9d00e75f7725e83ed603884d",
+        "annotated": false
+      },
+      {
+        "name": "v0.1.18",
+        "sha": "ba709f0578653f8a65869f9b862bd47455cd96d2",
+        "annotated": false
+      }
+    ],
+    "latest_release": {
+      "tag_name": "v0.1.22",
+      "published_at": "2026-04-24T02:30:16Z",
+      "target_commitish": "f77273f4c914e4bf38440cf36a0369cb64a37489"
+    },
+    "area": "ci-tooling-action",
+    "feasibility_android_dawn": "GitHub Action TypeScript pemanggil Gemini CLI untuk tugas issue/PR; tooling CI bukan aplikasi; butuh secret GEMINI_API_KEY dan permission minimal.",
+    "decision": "Dipakai di workflow ter-gate (Phase 2); pin SHA penuh; secret hanya di GitHub Secrets; tanpa fallback unlimited (ADR-0003).",
+    "special_notes": {
+      "local_workflow_pin_sha": "07d4f8d2ee4a891b5e2541e0ea2c78536ed7147d",
+      "pinned_in_workflows": [
+        "gemini-dispatch.yml",
+        "gemini-issue-task.yml",
+        "gemini-review.yml"
+      ],
+      "pin_note": "Ketiga workflow memakai pin full SHA yang sama dengan tip main recheck ini; tag terbaru rilis v0.1.22 (2026-04-24) lebih lama dari tip main (2026-11-29)."
+    },
+    "sources": [
+      "https://api.github.com/repos/google-github-actions/run-gemini-cli",
+      "https://api.github.com/repos/google-github-actions/run-gemini-cli/commits/main",
+      "https://api.github.com/repos/google-github-actions/run-gemini-cli/tags?per_page=100",
+      "https://api.github.com/repos/google-github-actions/run-gemini-cli/contents",
+      "https://api.github.com/repos/google-github-actions/run-gemini-cli/releases/latest"
+    ]
+  }
+]

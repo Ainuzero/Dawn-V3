@@ -1,0 +1,495 @@
+{
+  "metadata_generated_at": "2026-12-14T04:31:37Z",
+  "scope": "Phase 1 blueprint refresh (pass 2) for DAWN V3; third-party upstream evidence only; no APK built by DAWN V3 in this pass",
+  "uapmd": {
+    "full_name": "atsushieno/uapmd",
+    "html_url": "https://github.com/atsushieno/uapmd",
+    "default_branch": "main",
+    "head_sha": "0e89a09df20fa440b277e2f70495c889941402c8",
+    "commit_date": "2026-12-14T04:17:26Z",
+    "commit_message": "graph: fix volume node which was disconnected on DAG. (Codex)\n\nThis actually means our post-plugin-graph node chain is NOT customizable\nat all, which needs correct replacement at some stage.\nSeealso https://github.com/atsushieno/uapmd/issues/68 and https://github.com/atsushieno/uapmd/issues/55",
+    "license_spdx": "MIT",
+    "license_root_text": "MIT (Copyright (c) 2024-2026 Atsushi Eno; LICENSE); opt-in modules uapmd-ara/uapmd-mir ship under Apache-2.0 (LICENSE.APACHE-2.0.txt)",
+    "archived": false,
+    "stars": 44,
+    "open_issues": 16,
+    "pushed_at": "2026-12-14T04:18:56Z",
+    "latest_tag": {
+      "name": "0.7.0",
+      "sha": "9f708d3300b4a6f8109eee0fadccf286db8b7a45"
+    },
+    "latest_tags": [
+      {
+        "name": "0.7.0",
+        "sha": "9f708d3300b4a6f8109eee0fadccf286db8b7a45"
+      },
+      {
+        "name": "0.6.0",
+        "sha": "7ac784384ee2d803d3b38f06bb47996482f2914c"
+      },
+      {
+        "name": "0.5.6",
+        "sha": "93c25a7093967efb9d10787239248e74204ac927"
+      },
+      {
+        "name": "0.5.5",
+        "sha": "136ed3e6084d71562568a74b8051304fe09bd3de"
+      },
+      {
+        "name": "0.5.2",
+        "sha": "003ebe34093aaef4237387303f6589af074d11ef"
+      },
+      {
+        "name": "0.5.1",
+        "sha": "e4f6acb66947d9bf68766b2a515dca09451baa10"
+      },
+      {
+        "name": "0.5.0",
+        "sha": "49828c056a4cce4ae995542ffdee4e929b3bf4a9"
+      },
+      {
+        "name": "0.4.0",
+        "sha": "a7c93c7da6946d4bdf6f6e51435e71b75d40b434"
+      }
+    ],
+    "latest_release": {
+      "tag_name": "0.7.0",
+      "name": "0.7.0",
+      "published_at": "2026-11-25T04:24:37Z",
+      "draft": false,
+      "prerelease": false,
+      "has_android_apk_asset": true,
+      "apk_assets": [
+        "app-debug.apk"
+      ],
+      "aab_assets": [
+        "app-release.aab"
+      ],
+      "assets": [
+        {
+          "name": "app-debug.apk",
+          "size_bytes": 77803542,
+          "url": "https://github.com/atsushieno/uapmd/releases/download/0.7.0/app-debug.apk"
+        },
+        {
+          "name": "app-release.aab",
+          "size_bytes": 48743354,
+          "url": "https://github.com/atsushieno/uapmd/releases/download/0.7.0/app-release.aab"
+        },
+        {
+          "name": "uapmd-0.7.0-1.x86_64.rpm",
+          "size_bytes": 18394246,
+          "url": "https://github.com/atsushieno/uapmd/releases/download/0.7.0/uapmd-0.7.0-1.x86_64.rpm"
+        },
+        {
+          "name": "uapmd-0.7.0-Darwin.dmg",
+          "size_bytes": 8321360,
+          "url": "https://github.com/atsushieno/uapmd/releases/download/0.7.0/uapmd-0.7.0-Darwin.dmg"
+        },
+        {
+          "name": "uapmd-0.7.0-Linux.tar.xz",
+          "size_bytes": 11730932,
+          "url": "https://github.com/atsushieno/uapmd/releases/download/0.7.0/uapmd-0.7.0-Linux.tar.xz"
+        },
+        {
+          "name": "uapmd-0.7.0-win64.exe",
+          "size_bytes": 33154316,
+          "url": "https://github.com/atsushieno/uapmd/releases/download/0.7.0/uapmd-0.7.0-win64.exe"
+        },
+        {
+          "name": "uapmd-0.7.0-win64.zip",
+          "size_bytes": 63301518,
+          "url": "https://github.com/atsushieno/uapmd/releases/download/0.7.0/uapmd-0.7.0-win64.zip"
+        },
+        {
+          "name": "uapmd-app.js",
+          "size_bytes": 353637,
+          "url": "https://github.com/atsushieno/uapmd/releases/download/0.7.0/uapmd-app.js"
+        },
+        {
+          "name": "uapmd-app.wasm",
+          "size_bytes": 9716377,
+          "url": "https://github.com/atsushieno/uapmd/releases/download/0.7.0/uapmd-app.wasm"
+        },
+        {
+          "name": "uapmd_0.7.0_amd64.deb",
+          "size_bytes": 18388756,
+          "url": "https://github.com/atsushieno/uapmd/releases/download/0.7.0/uapmd_0.7.0_amd64.deb"
+        }
+      ],
+      "html_url": "https://github.com/atsushieno/uapmd/releases/tag/0.7.0"
+    },
+    "upstream_android_runs": {
+      "summary": {
+        "label": "THIRD-PARTY upstream evidence (atsushieno/*), NOT a DAWN V3 build",
+        "workflow_file": ".github/workflows/android.yml (name: build android)",
+        "trigger": "workflow_dispatch / workflow_call only; never runs on push",
+        "total_runs": 24,
+        "success": 21,
+        "failure": 3,
+        "latest_success": {
+          "id": 45523451708,
+          "conclusion": "success",
+          "created_at": "2026-11-25T01:08:09Z",
+          "head_sha": "9f708d3300b4a6f8109eee0fadccf286db8b7a45",
+          "head_branch": "main",
+          "estimated_duration_seconds": 1722,
+          "html_url": "https://github.com/atsushieno/uapmd/actions/runs/45523451708",
+          "job_timing_seconds": {
+            "job_wall_span": 1728,
+            "publish_aap_core": 559,
+            "publish_aap_ara": 75,
+            "build_assembleDebug_bundleRelease": 1021
+          },
+          "note": "Job steps from GET actions/runs/45523451708/jobs; wall span from started_at/completed_at."
+        }
+      },
+      "recent": [
+        {
+          "id": 45523451708,
+          "workflow_name": "build android",
+          "conclusion": "success",
+          "status": "completed",
+          "event": "workflow_dispatch",
+          "head_branch": "main",
+          "head_sha": "9f708d3300b4a6f8109eee0fadccf286db8b7a45",
+          "created_at": "2026-11-25T01:08:09Z",
+          "run_started_at": "2026-11-25T01:08:09Z",
+          "estimated_duration_seconds": 1722,
+          "html_url": "https://github.com/atsushieno/uapmd/actions/runs/45523451708"
+        },
+        {
+          "id": 42461627220,
+          "workflow_name": "build android",
+          "conclusion": "success",
+          "status": "completed",
+          "event": "workflow_dispatch",
+          "head_branch": "main",
+          "head_sha": "9de56a8d77fb0a7dce0a983d1234b069940f6b86",
+          "created_at": "2026-11-08T08:08:15Z",
+          "run_started_at": "2026-11-08T08:08:15Z",
+          "estimated_duration_seconds": 1812,
+          "html_url": "https://github.com/atsushieno/uapmd/actions/runs/42461627220"
+        },
+        {
+          "id": 40919943103,
+          "workflow_name": "build android",
+          "conclusion": "success",
+          "status": "completed",
+          "event": "workflow_dispatch",
+          "head_branch": "main",
+          "head_sha": "840b2388d74803b248fd77c54eaf7ec31886d786",
+          "created_at": "2026-10-29T17:17:44Z",
+          "run_started_at": "2026-10-29T17:17:44Z",
+          "estimated_duration_seconds": 1567,
+          "html_url": "https://github.com/atsushieno/uapmd/actions/runs/40919943103"
+        },
+        {
+          "id": 39397155839,
+          "workflow_name": "build android",
+          "conclusion": "success",
+          "status": "completed",
+          "event": "workflow_dispatch",
+          "head_branch": "main",
+          "head_sha": "bba2bd85eef6c83dce5f1ca15c6783e0e241c9ce",
+          "created_at": "2026-10-20T08:57:28Z",
+          "run_started_at": "2026-10-20T08:57:28Z",
+          "estimated_duration_seconds": 1842,
+          "html_url": "https://github.com/atsushieno/uapmd/actions/runs/39397155839"
+        },
+        {
+          "id": 35977888060,
+          "workflow_name": "build android",
+          "conclusion": "success",
+          "status": "completed",
+          "event": "workflow_dispatch",
+          "head_branch": "main",
+          "head_sha": "f5d490d53e6a1d02775e029e34558b90d1c0f605",
+          "created_at": "2026-09-24T08:53:19Z",
+          "run_started_at": "2026-09-24T08:53:19Z",
+          "estimated_duration_seconds": 1390,
+          "html_url": "https://github.com/atsushieno/uapmd/actions/runs/35977888060"
+        },
+        {
+          "id": 35858728134,
+          "workflow_name": "build android",
+          "conclusion": "success",
+          "status": "completed",
+          "event": "workflow_dispatch",
+          "head_branch": "main",
+          "head_sha": "b9da35bf08b1b7faeedab9eac63d77f54167d0a7",
+          "created_at": "2026-09-23T12:09:21Z",
+          "run_started_at": "2026-09-23T12:09:21Z",
+          "estimated_duration_seconds": 1796,
+          "html_url": "https://github.com/atsushieno/uapmd/actions/runs/35858728134"
+        },
+        {
+          "id": 35331142799,
+          "workflow_name": "build android",
+          "conclusion": "success",
+          "status": "completed",
+          "event": "workflow_dispatch",
+          "head_branch": "custom-hosting",
+          "head_sha": "aa71afb6c1639107886ecb5ad899183e9a2c8a14",
+          "created_at": "2026-09-18T09:44:53Z",
+          "run_started_at": "2026-09-18T09:44:53Z",
+          "estimated_duration_seconds": 1757,
+          "html_url": "https://github.com/atsushieno/uapmd/actions/runs/35331142799"
+        },
+        {
+          "id": 34583240343,
+          "workflow_name": "build android",
+          "conclusion": "success",
+          "status": "completed",
+          "event": "workflow_dispatch",
+          "head_branch": "main",
+          "head_sha": "7e2dc7cdb931003140677b39137c45db1935e9cf",
+          "created_at": "2026-09-11T09:15:06Z",
+          "run_started_at": "2026-09-11T09:15:06Z",
+          "estimated_duration_seconds": 1726,
+          "html_url": "https://github.com/atsushieno/uapmd/actions/runs/34583240343"
+        },
+        {
+          "id": 34573869324,
+          "workflow_name": "build android",
+          "conclusion": "failure",
+          "status": "completed",
+          "event": "workflow_dispatch",
+          "head_branch": "main",
+          "head_sha": "7e2dc7cdb931003140677b39137c45db1935e9cf",
+          "created_at": "2026-09-11T07:19:50Z",
+          "run_started_at": "2026-09-11T07:19:50Z",
+          "estimated_duration_seconds": 577,
+          "html_url": "https://github.com/atsushieno/uapmd/actions/runs/34573869324"
+        },
+        {
+          "id": 32450270021,
+          "workflow_name": "build android",
+          "conclusion": "success",
+          "status": "completed",
+          "event": "workflow_dispatch",
+          "head_branch": "main",
+          "head_sha": "19f9aa5b0d948f425743f1fe80cdf172f553463f",
+          "created_at": "2026-08-21T05:21:50Z",
+          "run_started_at": "2026-08-21T05:21:50Z",
+          "estimated_duration_seconds": 1269,
+          "html_url": "https://github.com/atsushieno/uapmd/actions/runs/32450270021"
+        }
+      ]
+    },
+    "build_prerequisites": [
+      "Runner ubuntu-24.04; JDK 17 Temurin via actions/setup-java@v4 (raw: uapmd-android.yml 'set up JDK 17')",
+      "AGP 9.4.1; androidSdkTools 36.1; compileSdk=targetSdk=37; minSdk=31 (android/gradle/libs.versions.toml; android/app/build.gradle.kts)",
+      "ndkVersion 29.0.14206865 (android/app/build.gradle.kts)",
+      "externalNativeBuild CMake version 4.1.2; path android/app/src/main/cpp/CMakeLists.txt; cppFlags -std=c++23 -fexceptions; -DANDROID_STL=c++_shared; -DCMAKE_BUILD_TYPE=Release",
+      "ndk.abiFilters: arm64-v8a, x86_64",
+      "CPM: source/cmake/CPM.cmake; Actions cache ~/.cache/CPM/uapmd (key cpm-android-...); env CPM_SOURCE_CACHE=/home/runner/.cache/CPM/uapmd",
+      "actions/checkout@v6 with submodules: recursive; android/.gitmodules declares external/uapmd (core) and external/aap-core",
+      "Sibling repo atsushieno/aap-core checked out to android/external/aap-core; step 'publish aap-core to mavenLocal': cd android/external/aap-core && ./gradlew --no-daemon publishToMavenLocal",
+      "Sibling repo atsushieno/aap-ara checked out to android/external/aap-ara; step 'publish aap-ara to mavenLocal': cd android/external/aap-ara && ./gradlew --no-daemon :androidaudioplugin-ara:publishToMavenLocal",
+      "CMake feature flags ON upstream (android/app/build.gradle.kts defaultConfig.externalNativeBuild.cmake.arguments): -DUAPMD_ENABLE_ARA=ON, -DUAPMD_ENABLE_MIR=ON, -DUAPMD_ENABLE_BASIC_PITCH=ON, -DUAPMD_ENABLE_DEMUCS_CPP=ON, -DUAPMD_ENABLE_LIBROSA_CPP=ON, -DUAPMD_ENABLE_DRUM_SCRIPT=ON, -DUAPMD_ENABLE_JSFX=ON; plus -DAAP_DIR=<abs path to aap-core>, -DMIDICCI_SKIP_TOOLS=ON, -DCPM_SOURCE_CACHE=<cache dir>",
+      "Build command (upstream): cd android && ./gradlew --no-daemon assembleDebug bundleRelease (debug-only spike may run assembleDebug first; bundleRelease needs SIGNING_* secrets)",
+      "Local/binary deps: android/external/SDL3-3.4.0.aar (files(...)); Maven: org.androidaudioplugin:androidaudioplugin:0.12.2, :manager:0.12.2, :ara:0.1.2; com.google.oboe:oboe:1.11.0",
+      "Release bundle signing uses secrets SIGNING_KEY_BASE64/SIGNING_KEY_ALIAS/SIGNING_KEY_STORE_PASSWORD/SIGNING_KEY_PASSWORD; debug APK does not require them",
+      "Host VM blocker: no Android SDK, no NDK, no CMake/CPM, no Gradle, no adb -> local APK build impossible in this environment (see build-feasibility-report.md section 1)"
+    ],
+    "sources": [
+      "https://api.github.com/repos/atsushieno/uapmd",
+      "https://api.github.com/repos/atsushieno/uapmd/commits/main",
+      "https://api.github.com/repos/atsushieno/uapmd/tags?per_page=10",
+      "https://api.github.com/repos/atsushieno/uapmd/releases?per_page=10",
+      "https://api.github.com/repos/atsushieno/uapmd/actions/workflows",
+      "https://api.github.com/repos/atsushieno/uapmd/actions/workflows/266165839/runs?per_page=30",
+      "https://api.github.com/repos/atsushieno/uapmd/actions/runs/45523451708/jobs?per_page=30",
+      "https://raw.githubusercontent.com/atsushieno/uapmd/main/.github/workflows/android.yml",
+      "https://raw.githubusercontent.com/atsushieno/uapmd/main/.github/workflows/actions.yml",
+      "https://raw.githubusercontent.com/atsushieno/uapmd/main/android/app/build.gradle.kts",
+      "https://raw.githubusercontent.com/atsushieno/uapmd/main/android/.gitmodules",
+      "https://raw.githubusercontent.com/atsushieno/uapmd/main/android/gradle/libs.versions.toml",
+      "https://raw.githubusercontent.com/atsushieno/uapmd/main/android/settings.gradle.kts",
+      "https://raw.githubusercontent.com/atsushieno/uapmd/main/android/build.gradle.kts",
+      "https://raw.githubusercontent.com/atsushieno/uapmd/main/android/gradle.properties",
+      "https://raw.githubusercontent.com/atsushieno/uapmd/main/android/README.md",
+      "https://raw.githubusercontent.com/atsushieno/uapmd/main/android/app/src/main/AndroidManifest.xml",
+      "https://raw.githubusercontent.com/atsushieno/uapmd/main/LICENSE",
+      "https://raw.githubusercontent.com/atsushieno/uapmd/main/README.md",
+      "https://api.github.com/repos/atsushieno/aap-core",
+      "https://api.github.com/repos/atsushieno/aap-core/commits/main",
+      "https://api.github.com/repos/atsushieno/aap-core/tags?per_page=10",
+      "https://api.github.com/repos/atsushieno/aap-core/releases?per_page=10",
+      "https://raw.githubusercontent.com/atsushieno/aap-core/main/LICENSE",
+      "https://api.github.com/repos/atsushieno/aap-ara",
+      "https://api.github.com/repos/atsushieno/aap-ara/commits/main",
+      "https://api.github.com/repos/atsushieno/aap-ara/tags?per_page=10",
+      "https://api.github.com/repos/atsushieno/aap-ara/releases?per_page=10",
+      "https://raw.githubusercontent.com/atsushieno/aap-ara/main/LICENSE"
+    ]
+  },
+  "aap-core": {
+    "full_name": "atsushieno/aap-core",
+    "html_url": "https://github.com/atsushieno/aap-core",
+    "default_branch": "main",
+    "head_sha": "8f87d406e5bd1b551617bb23220143c8577d3f6a",
+    "commit_date": "2026-12-13T10:04:16Z",
+    "commit_message": "slightyly change tail comment on INFINITE; it is unknown, not infinite.",
+    "license_spdx": "MIT",
+    "license_root_text": "MIT (Copyright (c) 2019-* Audio Plugins For Android developers; LICENSE)",
+    "archived": false,
+    "stars": 151,
+    "open_issues": 9,
+    "pushed_at": "2026-12-13T10:04:59Z",
+    "latest_tag": {
+      "name": "v0.12.2",
+      "sha": "cfd220babd200e59a938829ef7536c0a3bef788a"
+    },
+    "latest_tags": [
+      {
+        "name": "v0.12.2",
+        "sha": "cfd220babd200e59a938829ef7536c0a3bef788a"
+      },
+      {
+        "name": "v0.12.0",
+        "sha": "a846943cc090efb837f4951ab6d58272417f7ebf"
+      },
+      {
+        "name": "v0.11.2",
+        "sha": "4b3379ad0f2a6c9586c85188cea29a121d924fdf"
+      },
+      {
+        "name": "v0.11.1",
+        "sha": "417335e75acc2b0e8387bbcffd495b768c5f5e51"
+      },
+      {
+        "name": "v0.11.0",
+        "sha": "2f6290001e2de6008fac903d1df1faf46a3f02b7"
+      }
+    ],
+    "latest_release": {
+      "tag_name": "v0.12.2",
+      "name": "v0.12.2",
+      "published_at": "2026-11-22T08:37:07Z",
+      "draft": false,
+      "prerelease": false,
+      "has_android_apk_asset": false,
+      "apk_assets": [],
+      "aab_assets": [],
+      "assets": [
+        {
+          "name": "androidaudioplugin-js-controller-release.aar",
+          "size_bytes": 7907095,
+          "url": "https://github.com/atsushieno/aap-core/releases/download/v0.12.2/androidaudioplugin-js-controller-release.aar"
+        },
+        {
+          "name": "androidaudioplugin-manager-release.aar",
+          "size_bytes": 11355759,
+          "url": "https://github.com/atsushieno/aap-core/releases/download/v0.12.2/androidaudioplugin-manager-release.aar"
+        },
+        {
+          "name": "androidaudioplugin-midi-device-service-release.aar",
+          "size_bytes": 35309287,
+          "url": "https://github.com/atsushieno/aap-core/releases/download/v0.12.2/androidaudioplugin-midi-device-service-release.aar"
+        },
+        {
+          "name": "androidaudioplugin-release.aar",
+          "size_bytes": 30708791,
+          "url": "https://github.com/atsushieno/aap-core/releases/download/v0.12.2/androidaudioplugin-release.aar"
+        },
+        {
+          "name": "androidaudioplugin-testing-release.aar",
+          "size_bytes": 14798,
+          "url": "https://github.com/atsushieno/aap-core/releases/download/v0.12.2/androidaudioplugin-testing-release.aar"
+        },
+        {
+          "name": "androidaudioplugin-ui-compose-app-release.aar",
+          "size_bytes": 200635,
+          "url": "https://github.com/atsushieno/aap-core/releases/download/v0.12.2/androidaudioplugin-ui-compose-app-release.aar"
+        },
+        {
+          "name": "androidaudioplugin-ui-compose-release.aar",
+          "size_bytes": 78165,
+          "url": "https://github.com/atsushieno/aap-core/releases/download/v0.12.2/androidaudioplugin-ui-compose-release.aar"
+        },
+        {
+          "name": "androidaudioplugin-ui-web-release.aar",
+          "size_bytes": 89951,
+          "url": "https://github.com/atsushieno/aap-core/releases/download/v0.12.2/androidaudioplugin-ui-web-release.aar"
+        }
+      ],
+      "html_url": "https://github.com/atsushieno/aap-core/releases/tag/v0.12.2"
+    },
+    "upstream_android_runs": [],
+    "build_prerequisites": [
+      "Consumed by uapmd Android build as sibling checkout at android/external/aap-core",
+      "Publish step: cd android/external/aap-core && ./gradlew --no-daemon publishToMavenLocal (uapmd-android.yml)",
+      "android/gradle/libs.versions.toml pins Maven coordinate org.androidaudioplugin:androidaudioplugin 0.12.2 and manager 0.12.2; latest tag v0.12.2 matches that version; HEAD main may be newer than the released tag",
+      "Release AARs exist under GitHub releases (e.g. androidaudioplugin-release.aar) but uapmd upstream CI consumes mavenLocal publication of checked-out ref, not the release AARs"
+    ],
+    "sources": [
+      "https://api.github.com/repos/atsushieno/aap-core",
+      "https://api.github.com/repos/atsushieno/aap-core/commits/main",
+      "https://api.github.com/repos/atsushieno/aap-core/tags?per_page=10",
+      "https://api.github.com/repos/atsushieno/aap-core/releases?per_page=10",
+      "https://raw.githubusercontent.com/atsushieno/aap-core/main/LICENSE"
+    ]
+  },
+  "aap-ara": {
+    "full_name": "atsushieno/aap-ara",
+    "html_url": "https://github.com/atsushieno/aap-ara",
+    "default_branch": "main",
+    "head_sha": "8bc7bb10185ac04431e38ec7f683a01ad918091a",
+    "commit_date": "2026-12-13T08:25:54Z",
+    "commit_message": "replace use of <ports> metadata with buses extension. (Claude)\n\ncontext: https://github.com/atsushieno/aap-core/issues/237",
+    "license_spdx": "NOASSERTION",
+    "license_spdx_note": "GitHub API reports NOASSERTION for this repo, but root LICENSE file text is Apache License 2.0 (Copyright 2026 Audio Plugins For Android developers); audit recorded as Apache-2.0 per file text",
+    "archived": false,
+    "stars": 1,
+    "open_issues": 0,
+    "pushed_at": "2026-12-13T08:26:19Z",
+    "latest_tag": {
+      "name": "v0.1.2",
+      "sha": "c91a22bb77eb12c755e653fee3976bc12ccbd6a0"
+    },
+    "latest_tags": [
+      {
+        "name": "v0.1.2",
+        "sha": "c91a22bb77eb12c755e653fee3976bc12ccbd6a0"
+      },
+      {
+        "name": "v0.1.0",
+        "sha": "65a37bc929959aefeea6e75e0d5030256c494c74"
+      }
+    ],
+    "latest_release": {
+      "tag_name": "v0.1.2",
+      "name": "v0.1.2",
+      "published_at": "2026-11-22T10:16:18Z",
+      "draft": false,
+      "prerelease": false,
+      "has_android_apk_asset": false,
+      "apk_assets": [],
+      "aab_assets": [],
+      "assets": [
+        {
+          "name": "androidaudioplugin-ara-release.aar",
+          "size_bytes": 4431620,
+          "url": "https://github.com/atsushieno/aap-ara/releases/download/v0.1.2/androidaudioplugin-ara-release.aar"
+        }
+      ],
+      "html_url": "https://github.com/atsushieno/aap-ara/releases/tag/v0.1.2"
+    },
+    "upstream_android_runs": [],
+    "build_prerequisites": [
+      "Consumed by uapmd Android build as sibling checkout at android/external/aap-ara",
+      "Publish step: cd android/external/aap-ara && ./gradlew --no-daemon :androidaudioplugin-ara:publishToMavenLocal (uapmd-android.yml); README also shows git submodule update --init --recursive before publish",
+      "android/gradle/libs.versions.toml pins org.androidaudioplugin:androidaudioplugin-ara 0.1.2; latest tag v0.1.2 matches that version; HEAD main may be newer",
+      "Required when -DUAPMD_ENABLE_ARA=ON; a debug-only core-feature spike may disable ARA (and skip this publish) after recording the deviation"
+    ],
+    "sources": [
+      "https://api.github.com/repos/atsushieno/aap-ara",
+      "https://api.github.com/repos/atsushieno/aap-ara/commits/main",
+      "https://api.github.com/repos/atsushieno/aap-ara/tags?per_page=10",
+      "https://api.github.com/repos/atsushieno/aap-ara/releases?per_page=10",
+      "https://raw.githubusercontent.com/atsushieno/aap-ara/main/LICENSE"
+    ]
+  }
+}
