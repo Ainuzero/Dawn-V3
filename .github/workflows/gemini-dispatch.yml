@@ -1,0 +1,49 @@
+name: gemini-dispatch
+
+# Agent task manual pada issue tertentu. Guard memakai env + shell, bukan `if` tingkat job
+# yang tidak boleh membaca secrets. Action dipin ke SHA tinjauan; permission minimal.
+
+on:
+  workflow_dispatch:
+    inputs:
+      issue_number:
+        description: "Nomor issue yang dikerjakan"
+        required: true
+        type: string
+      instruction:
+        description: "Instruksi ringkas (lihat GEMINI.md)"
+        required: true
+        type: string
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Guard GEMINI_API_KEY
+        id: guard
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          if [ -n "$GEMINI_API_KEY" ]; then echo "enabled=true" >> "$GITHUB_OUTPUT"; else echo "enabled=false" >> "$GITHUB_OUTPUT"; fi
+
+      - name: Skip when secret absent
+        if: steps.guard.outputs.enabled != 'true'
+        run: echo "GEMINI_API_KEY kosong; workflow dilewati. Tambahkan secret saat agent diaktifkan."
+
+      - name: Gemini CLI on issue
+        if: steps.guard.outputs.enabled == 'true'
+        uses: google-github-actions/run-gemini-cli@07d4f8d2ee4a891b5e2541e0ea2c78536ed7147d
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        with:
+          github_issue_number: ${{ inputs.issue_number }}
+          prompt: |
+            Baca GEMINI.md dan docs/adr/. Kerjakan issue #${{ inputs.issue_number }} dengan perubahan
+            kecil pada branch fitur, tambah test bila logika berubah, dan jangan push ke main.
+            Instruksi: ${{ inputs.instruction }}
