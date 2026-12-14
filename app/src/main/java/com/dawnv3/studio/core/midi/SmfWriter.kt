@@ -37,7 +37,7 @@ object SmfWriter {
 
         tracks.forEach { track ->
             val events = mutableListOf<Pair<Long, ByteArray>>()
-            events += 0L to byteArrayOf(0xC0 or (track.channel and 0x0F), track.program.toByte())
+            events += 0L to byteArrayOf((0xC0 or (track.channel and 0x0F)).toByte(), track.program.toByte())
             track.notes.forEach { note ->
                 val on = byteArrayOf(
                     (0x90 or (note.channel and 0x0F)).toByte(),
